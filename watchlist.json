@@ -147,68 +147,6 @@
    ]
   },
   {
-   "advisory": "citrix-2026-11-13",
-   "name": "citrix-2026-11-13",
-   "title": "Citrix (NetScaler ADC, NetScaler Gateway)",
-   "cves": [
-    "CVE-2026-107407",
-    "CVE-2026-107408",
-    "CVE-2026-107409",
-    "CVE-2026-107410",
-    "CVE-2026-107411",
-    "CVE-2026-107412",
-    "CVE-2026-107413",
-    "CVE-2026-107414",
-    "CVE-2026-107415",
-    "CVE-2026-111333",
-    "CVE-2026-111334",
-    "CVE-2026-111335",
-    "CVE-2026-111336",
-    "CVE-2026-111337",
-    "CVE-2026-111338",
-    "CVE-2026-111339",
-    "CVE-2026-111340",
-    "CVE-2026-111341",
-    "CVE-2026-111342",
-    "CVE-2026-120860",
-    "CVE-2026-120861",
-    "CVE-2026-120862",
-    "CVE-2026-120863",
-    "CVE-2026-120864",
-    "CVE-2026-120865",
-    "CVE-2026-120866",
-    "CVE-2026-120867"
-   ],
-   "cve_count": 27,
-   "kev_cves": [],
-   "day0": "2026-11-13",
-   "added": "2026-11-21",
-   "rung": 0,
-   "label": "Theoretical",
-   "driven_by": "CVE-2026-120860",
-   "window": "7 days",
-   "due": "2026-11-20",
-   "recheck_by": "2026-11-20",
-   "owner": "Steven",
-   "expires": null,
-   "status": "light duty",
-   "tripwire": "a public PoC",
-   "smb_match": [
-    "citrix"
-   ],
-   "edge": true,
-   "remote_access": false,
-   "max_cvss": 9.5,
-   "history": [
-    {
-     "date": "2026-11-21",
-     "rung": 0,
-     "status": "light duty",
-     "note": "intake"
-    }
-   ]
-  },
-  {
    "advisory": "chrome-release-2026-11-03",
    "name": "chrome-release-2026-11-03",
    "title": "Google release, 2026-11-03",
@@ -1813,58 +1751,6 @@
    ]
   },
   {
-   "advisory": "n-able-2026-11-17",
-   "name": "n-able-2026-11-17",
-   "title": "N-able (N-central, N-central Patch Management Component)",
-   "cves": [
-    "CVE-2026-129271",
-    "CVE-2026-129272",
-    "CVE-2026-129273",
-    "CVE-2026-129274",
-    "CVE-2026-129275",
-    "CVE-2026-129276",
-    "CVE-2026-129277",
-    "CVE-2026-129278",
-    "CVE-2026-129279",
-    "CVE-2026-129280",
-    "CVE-2026-129281",
-    "CVE-2026-129282",
-    "CVE-2026-129283",
-    "CVE-2026-129284",
-    "CVE-2026-129285",
-    "CVE-2026-129286",
-    "CVE-2026-129287"
-   ],
-   "cve_count": 17,
-   "kev_cves": [],
-   "day0": "2026-11-17",
-   "added": "2026-11-21",
-   "rung": 0,
-   "label": "Theoretical",
-   "driven_by": "CVE-2026-129276",
-   "window": "72 hours",
-   "due": "2026-11-20",
-   "recheck_by": "2026-11-20",
-   "owner": "Steven",
-   "expires": null,
-   "status": "light duty",
-   "tripwire": "a public PoC",
-   "smb_match": [
-    "n-able"
-   ],
-   "edge": false,
-   "remote_access": true,
-   "max_cvss": 9.3,
-   "history": [
-    {
-     "date": "2026-11-21",
-     "rung": 0,
-     "status": "light duty",
-     "note": "intake"
-    }
-   ]
-  },
-  {
    "advisory": "https://github.com/php/php-src/security/advisories/GHSA-gr4f-wgx5-jpfv",
    "name": "GHSA-gr4f-wgx5-jpfv",
    "title": "PHP Group (PHP)",
@@ -2926,42 +2812,6 @@
    ]
   },
   {
-   "advisory": "sophos-2026-10-28",
-   "name": "sophos-2026-10-28",
-   "title": "Sophos (SG UTM)",
-   "cves": [
-    "CVE-2026-118633"
-   ],
-   "cve_count": 1,
-   "kev_cves": [],
-   "day0": "2026-10-28",
-   "added": "2026-11-21",
-   "rung": 0,
-   "label": "Theoretical",
-   "driven_by": "CVE-2026-118633",
-   "window": "normal cycle",
-   "due": "2026-11-27",
-   "recheck_by": "2026-11-27",
-   "owner": "Steven",
-   "expires": null,
-   "status": "watching",
-   "tripwire": "a public PoC",
-   "smb_match": [
-    "sophos"
-   ],
-   "edge": false,
-   "remote_access": false,
-   "max_cvss": 9.2,
-   "history": [
-    {
-     "date": "2026-11-21",
-     "rung": 0,
-     "status": "watching",
-     "note": "intake"
-    }
-   ]
-  },
-  {
    "advisory": "https://github.com/php/php-src/security/advisories/GHSA-q23r-hr55-xmpg",
    "name": "GHSA-q23r-hr55-xmpg",
    "title": "PHP Group (PHP)",
@@ -2988,42 +2838,6 @@
    "edge": false,
    "remote_access": false,
    "max_cvss": 6.3,
-   "history": [
-    {
-     "date": "2026-11-21",
-     "rung": 0,
-     "status": "watching",
-     "note": "intake"
-    }
-   ]
-  },
-  {
-   "advisory": "chrome-release-2026-10-28",
-   "name": "chrome-release-2026-10-28",
-   "title": "Google release, 2026-10-28",
-   "cves": [
-    "CVE-2026-106484"
-   ],
-   "cve_count": 1,
-   "kev_cves": [],
-   "day0": "2026-10-28",
-   "added": "2026-11-21",
-   "rung": 0,
-   "label": "Theoretical",
-   "driven_by": "CVE-2026-106484",
-   "window": "normal cycle",
-   "due": "2026-11-27",
-   "recheck_by": "2026-11-27",
-   "owner": "Steven",
-   "expires": null,
-   "status": "watching",
-   "tripwire": "a public PoC",
-   "smb_match": [
-    "google: chrome"
-   ],
-   "edge": false,
-   "remote_access": false,
-   "max_cvss": 4.4,
    "history": [
     {
      "date": "2026-11-21",
@@ -21350,7 +21164,221 @@
     }
    ],
    "closed_on": "2026-11-27"
+  },
+  {
+   "advisory": "citrix-2026-11-13",
+   "name": "citrix-2026-11-13",
+   "title": "Citrix (NetScaler ADC, NetScaler Gateway)",
+   "cves": [
+    "CVE-2026-107407",
+    "CVE-2026-107408",
+    "CVE-2026-107409",
+    "CVE-2026-107410",
+    "CVE-2026-107411",
+    "CVE-2026-107412",
+    "CVE-2026-107413",
+    "CVE-2026-107414",
+    "CVE-2026-107415",
+    "CVE-2026-111333",
+    "CVE-2026-111334",
+    "CVE-2026-111335",
+    "CVE-2026-111336",
+    "CVE-2026-111337",
+    "CVE-2026-111338",
+    "CVE-2026-111339",
+    "CVE-2026-111340",
+    "CVE-2026-111341",
+    "CVE-2026-111342",
+    "CVE-2026-120860",
+    "CVE-2026-120861",
+    "CVE-2026-120862",
+    "CVE-2026-120863",
+    "CVE-2026-120864",
+    "CVE-2026-120865",
+    "CVE-2026-120866",
+    "CVE-2026-120867"
+   ],
+   "cve_count": 27,
+   "kev_cves": [],
+   "day0": "2026-11-13",
+   "added": "2026-11-21",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-120860",
+   "window": "7 days",
+   "due": "2026-11-20",
+   "recheck_by": "2026-11-20",
+   "owner": "Steven",
+   "expires": null,
+   "status": "window passed",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "citrix"
+   ],
+   "edge": true,
+   "remote_access": false,
+   "max_cvss": 9.5,
+   "history": [
+    {
+     "date": "2026-11-21",
+     "rung": 0,
+     "status": "light duty",
+     "note": "intake"
+    },
+    {
+     "date": "2026-11-28",
+     "rung": 0,
+     "status": "window passed",
+     "note": "7 days past due with no escalation"
+    }
+   ],
+   "closed_on": "2026-11-28"
+  },
+  {
+   "advisory": "n-able-2026-11-17",
+   "name": "n-able-2026-11-17",
+   "title": "N-able (N-central, N-central Patch Management Component)",
+   "cves": [
+    "CVE-2026-129271",
+    "CVE-2026-129272",
+    "CVE-2026-129273",
+    "CVE-2026-129274",
+    "CVE-2026-129275",
+    "CVE-2026-129276",
+    "CVE-2026-129277",
+    "CVE-2026-129278",
+    "CVE-2026-129279",
+    "CVE-2026-129280",
+    "CVE-2026-129281",
+    "CVE-2026-129282",
+    "CVE-2026-129283",
+    "CVE-2026-129284",
+    "CVE-2026-129285",
+    "CVE-2026-129286",
+    "CVE-2026-129287"
+   ],
+   "cve_count": 17,
+   "kev_cves": [],
+   "day0": "2026-11-17",
+   "added": "2026-11-21",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-129276",
+   "window": "72 hours",
+   "due": "2026-11-20",
+   "recheck_by": "2026-11-20",
+   "owner": "Steven",
+   "expires": null,
+   "status": "window passed",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "n-able"
+   ],
+   "edge": false,
+   "remote_access": true,
+   "max_cvss": 9.3,
+   "history": [
+    {
+     "date": "2026-11-21",
+     "rung": 0,
+     "status": "light duty",
+     "note": "intake"
+    },
+    {
+     "date": "2026-11-28",
+     "rung": 0,
+     "status": "window passed",
+     "note": "7 days past due with no escalation"
+    }
+   ],
+   "closed_on": "2026-11-28"
+  },
+  {
+   "advisory": "sophos-2026-10-28",
+   "name": "sophos-2026-10-28",
+   "title": "Sophos (SG UTM)",
+   "cves": [
+    "CVE-2026-118633"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-10-28",
+   "added": "2026-11-21",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-118633",
+   "window": "normal cycle",
+   "due": "2026-11-27",
+   "recheck_by": "2026-11-27",
+   "owner": "Steven",
+   "expires": null,
+   "status": "held",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "sophos"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 9.2,
+   "history": [
+    {
+     "date": "2026-11-21",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    },
+    {
+     "date": "2026-11-28",
+     "rung": 0,
+     "status": "held",
+     "note": "quiet past its window; deferral held"
+    }
+   ],
+   "closed_on": "2026-11-28"
+  },
+  {
+   "advisory": "chrome-release-2026-10-28",
+   "name": "chrome-release-2026-10-28",
+   "title": "Google release, 2026-10-28",
+   "cves": [
+    "CVE-2026-106484"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-10-28",
+   "added": "2026-11-21",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-106484",
+   "window": "normal cycle",
+   "due": "2026-11-27",
+   "recheck_by": "2026-11-27",
+   "owner": "Steven",
+   "expires": null,
+   "status": "held",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "google: chrome"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 4.4,
+   "history": [
+    {
+     "date": "2026-11-21",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    },
+    {
+     "date": "2026-11-28",
+     "rung": 0,
+     "status": "held",
+     "note": "quiet past its window; deferral held"
+    }
+   ],
+   "closed_on": "2026-11-28"
   }
  ],
- "updated": "2026-11-27"
+ "updated": "2026-11-28"
 }
