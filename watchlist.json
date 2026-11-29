@@ -2,43 +2,6 @@
  "version": 2,
  "items": [
   {
-   "advisory": "qnap-2026-10-29",
-   "name": "qnap-2026-10-29",
-   "title": "QNAP Systems Inc. (Hybrid Backup Sync)",
-   "cves": [
-    "CVE-2025-62839",
-    "CVE-2025-62841"
-   ],
-   "cve_count": 2,
-   "kev_cves": [],
-   "day0": "2026-10-29",
-   "added": "2026-11-21",
-   "rung": 0,
-   "label": "Theoretical",
-   "driven_by": "CVE-2025-62841",
-   "window": "normal cycle",
-   "due": "2026-11-28",
-   "recheck_by": "2026-11-28",
-   "owner": "Steven",
-   "expires": null,
-   "status": "watching",
-   "tripwire": "a public PoC",
-   "smb_match": [
-    "qnap"
-   ],
-   "edge": false,
-   "remote_access": false,
-   "max_cvss": 8.7,
-   "history": [
-    {
-     "date": "2026-11-21",
-     "rung": 0,
-     "status": "watching",
-     "note": "intake"
-    }
-   ]
-  },
-  {
    "advisory": "synology-2026-11-18",
    "name": "synology-2026-11-18",
    "title": "Synology (DiskStation Manager (DSM))",
@@ -1172,58 +1135,6 @@
    "edge": false,
    "remote_access": false,
    "max_cvss": 9.8,
-   "history": [
-    {
-     "date": "2026-11-21",
-     "rung": 0,
-     "status": "watching",
-     "note": "intake"
-    }
-   ]
-  },
-  {
-   "advisory": "microsoft-release-2026-10-29",
-   "name": "microsoft-release-2026-10-29",
-   "title": "Microsoft release, 2026-10-29",
-   "cves": [
-    "CVE-2026-114148",
-    "CVE-2026-20942",
-    "CVE-2026-85330",
-    "CVE-2026-85890",
-    "CVE-2026-85897",
-    "CVE-2026-85899",
-    "CVE-2026-88077",
-    "CVE-2026-88078",
-    "CVE-2026-88090",
-    "CVE-2026-96187",
-    "CVE-2026-96192",
-    "CVE-2026-96196",
-    "CVE-2026-96198",
-    "CVE-2026-96199",
-    "CVE-2026-96203"
-   ],
-   "cve_count": 15,
-   "kev_cves": [],
-   "day0": "2026-10-29",
-   "added": "2026-11-21",
-   "rung": 0,
-   "label": "Theoretical",
-   "driven_by": "CVE-2026-88078",
-   "window": "normal cycle",
-   "due": "2026-11-28",
-   "recheck_by": "2026-11-28",
-   "owner": "Steven",
-   "expires": null,
-   "status": "watching",
-   "tripwire": "a public PoC",
-   "smb_match": [
-    "microsoft: .net",
-    "microsoft: edge",
-    "microsoft: windows"
-   ],
-   "edge": false,
-   "remote_access": false,
-   "max_cvss": 8.8,
    "history": [
     {
      "date": "2026-11-21",
@@ -3167,81 +3078,6 @@
    "smb_match": [
     "apple: ios",
     "apple: macos"
-   ],
-   "edge": false,
-   "remote_access": false,
-   "max_cvss": 8.8,
-   "history": [
-    {
-     "date": "2026-11-21",
-     "rung": 0,
-     "status": "watching",
-     "note": "intake"
-    }
-   ]
-  },
-  {
-   "advisory": "ubiquiti-2026-10-29",
-   "name": "ubiquiti-2026-10-29",
-   "title": "Ubiquiti Inc (WiFiman Desktop, WiFiman Desktop for macOS)",
-   "cves": [
-    "CVE-2026-119249",
-    "CVE-2026-119250",
-    "CVE-2026-119251"
-   ],
-   "cve_count": 3,
-   "kev_cves": [],
-   "day0": "2026-10-29",
-   "added": "2026-11-21",
-   "rung": 0,
-   "label": "Theoretical",
-   "driven_by": "CVE-2026-119251",
-   "window": "normal cycle",
-   "due": "2026-11-28",
-   "recheck_by": "2026-11-28",
-   "owner": "Steven",
-   "expires": null,
-   "status": "watching",
-   "tripwire": "a public PoC",
-   "smb_match": [
-    "ubiquiti"
-   ],
-   "edge": false,
-   "remote_access": false,
-   "max_cvss": 7.8,
-   "history": [
-    {
-     "date": "2026-11-21",
-     "rung": 0,
-     "status": "watching",
-     "note": "intake"
-    }
-   ]
-  },
-  {
-   "advisory": "veeam-2026-10-29",
-   "name": "veeam-2026-10-29",
-   "title": "Veeam (Management Pack for Microsoft System Center)",
-   "cves": [
-    "CVE-2026-107238",
-    "CVE-2026-107239"
-   ],
-   "cve_count": 2,
-   "kev_cves": [],
-   "day0": "2026-10-29",
-   "added": "2026-11-21",
-   "rung": 0,
-   "label": "Theoretical",
-   "driven_by": "CVE-2026-107238",
-   "window": "normal cycle",
-   "due": "2026-11-28",
-   "recheck_by": "2026-11-28",
-   "owner": "Steven",
-   "expires": null,
-   "status": "watching",
-   "tripwire": "a public PoC",
-   "smb_match": [
-    "veeam"
    ],
    "edge": false,
    "remote_access": false,
@@ -21378,7 +21214,199 @@
     }
    ],
    "closed_on": "2026-11-28"
+  },
+  {
+   "advisory": "qnap-2026-10-29",
+   "name": "qnap-2026-10-29",
+   "title": "QNAP Systems Inc. (Hybrid Backup Sync)",
+   "cves": [
+    "CVE-2025-62839",
+    "CVE-2025-62841"
+   ],
+   "cve_count": 2,
+   "kev_cves": [],
+   "day0": "2026-10-29",
+   "added": "2026-11-21",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2025-62841",
+   "window": "normal cycle",
+   "due": "2026-11-28",
+   "recheck_by": "2026-11-28",
+   "owner": "Steven",
+   "expires": null,
+   "status": "held",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "qnap"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 8.7,
+   "history": [
+    {
+     "date": "2026-11-21",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    },
+    {
+     "date": "2026-11-29",
+     "rung": 0,
+     "status": "held",
+     "note": "quiet past its window; deferral held"
+    }
+   ],
+   "closed_on": "2026-11-29"
+  },
+  {
+   "advisory": "microsoft-release-2026-10-29",
+   "name": "microsoft-release-2026-10-29",
+   "title": "Microsoft release, 2026-10-29",
+   "cves": [
+    "CVE-2026-114148",
+    "CVE-2026-20942",
+    "CVE-2026-85330",
+    "CVE-2026-85890",
+    "CVE-2026-85897",
+    "CVE-2026-85899",
+    "CVE-2026-88077",
+    "CVE-2026-88078",
+    "CVE-2026-88090",
+    "CVE-2026-96187",
+    "CVE-2026-96192",
+    "CVE-2026-96196",
+    "CVE-2026-96198",
+    "CVE-2026-96199",
+    "CVE-2026-96203"
+   ],
+   "cve_count": 15,
+   "kev_cves": [],
+   "day0": "2026-10-29",
+   "added": "2026-11-21",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-88078",
+   "window": "normal cycle",
+   "due": "2026-11-28",
+   "recheck_by": "2026-11-28",
+   "owner": "Steven",
+   "expires": null,
+   "status": "held",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "microsoft: .net",
+    "microsoft: edge",
+    "microsoft: windows"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 8.8,
+   "history": [
+    {
+     "date": "2026-11-21",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    },
+    {
+     "date": "2026-11-29",
+     "rung": 0,
+     "status": "held",
+     "note": "quiet past its window; deferral held"
+    }
+   ],
+   "closed_on": "2026-11-29"
+  },
+  {
+   "advisory": "ubiquiti-2026-10-29",
+   "name": "ubiquiti-2026-10-29",
+   "title": "Ubiquiti Inc (WiFiman Desktop, WiFiman Desktop for macOS)",
+   "cves": [
+    "CVE-2026-119249",
+    "CVE-2026-119250",
+    "CVE-2026-119251"
+   ],
+   "cve_count": 3,
+   "kev_cves": [],
+   "day0": "2026-10-29",
+   "added": "2026-11-21",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-119251",
+   "window": "normal cycle",
+   "due": "2026-11-28",
+   "recheck_by": "2026-11-28",
+   "owner": "Steven",
+   "expires": null,
+   "status": "held",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "ubiquiti"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 7.8,
+   "history": [
+    {
+     "date": "2026-11-21",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    },
+    {
+     "date": "2026-11-29",
+     "rung": 0,
+     "status": "held",
+     "note": "quiet past its window; deferral held"
+    }
+   ],
+   "closed_on": "2026-11-29"
+  },
+  {
+   "advisory": "veeam-2026-10-29",
+   "name": "veeam-2026-10-29",
+   "title": "Veeam (Management Pack for Microsoft System Center)",
+   "cves": [
+    "CVE-2026-107238",
+    "CVE-2026-107239"
+   ],
+   "cve_count": 2,
+   "kev_cves": [],
+   "day0": "2026-10-29",
+   "added": "2026-11-21",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-107238",
+   "window": "normal cycle",
+   "due": "2026-11-28",
+   "recheck_by": "2026-11-28",
+   "owner": "Steven",
+   "expires": null,
+   "status": "held",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "veeam"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 8.8,
+   "history": [
+    {
+     "date": "2026-11-21",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    },
+    {
+     "date": "2026-11-29",
+     "rung": 0,
+     "status": "held",
+     "note": "quiet past its window; deferral held"
+    }
+   ],
+   "closed_on": "2026-11-29"
   }
  ],
- "updated": "2026-11-28"
+ "updated": "2026-11-29"
 }
