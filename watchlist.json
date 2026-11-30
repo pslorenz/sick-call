@@ -2058,62 +2058,6 @@
    ]
   },
   {
-   "advisory": "chrome-release-2026-10-30",
-   "name": "chrome-release-2026-10-30",
-   "title": "Google release, 2026-10-30",
-   "cves": [
-    "CVE-2026-119260",
-    "CVE-2026-119261",
-    "CVE-2026-119262",
-    "CVE-2026-119263",
-    "CVE-2026-119264",
-    "CVE-2026-119265",
-    "CVE-2026-119266",
-    "CVE-2026-119267",
-    "CVE-2026-119268",
-    "CVE-2026-119269",
-    "CVE-2026-119270",
-    "CVE-2026-119271",
-    "CVE-2026-119272",
-    "CVE-2026-76024",
-    "CVE-2026-76025",
-    "CVE-2026-76026",
-    "CVE-2026-76027",
-    "CVE-2026-76028",
-    "CVE-2026-76029",
-    "CVE-2026-76030",
-    "CVE-2026-76031"
-   ],
-   "cve_count": 21,
-   "kev_cves": [],
-   "day0": "2026-10-30",
-   "added": "2026-11-21",
-   "rung": 0,
-   "label": "Theoretical",
-   "driven_by": "CVE-2026-76026",
-   "window": "normal cycle",
-   "due": "2026-11-29",
-   "recheck_by": "2026-11-29",
-   "owner": "Steven",
-   "expires": null,
-   "status": "watching",
-   "tripwire": "a public PoC",
-   "smb_match": [
-    "google: chrome"
-   ],
-   "edge": false,
-   "remote_access": false,
-   "max_cvss": 9.6,
-   "history": [
-    {
-     "date": "2026-11-21",
-     "rung": 0,
-     "status": "watching",
-     "note": "intake"
-    }
-   ]
-  },
-  {
    "advisory": "chrome-release-2026-11-11",
    "name": "chrome-release-2026-11-11",
    "title": "Google release, 2026-11-11",
@@ -2831,42 +2775,6 @@
    ]
   },
   {
-   "advisory": "microsoft-release-2026-10-30",
-   "name": "microsoft-release-2026-10-30",
-   "title": "Microsoft release, 2026-10-30",
-   "cves": [
-    "CVE-2026-69446"
-   ],
-   "cve_count": 1,
-   "kev_cves": [],
-   "day0": "2026-10-30",
-   "added": "2026-11-21",
-   "rung": 0,
-   "label": "Theoretical",
-   "driven_by": "CVE-2026-69446",
-   "window": "normal cycle",
-   "due": "2026-11-29",
-   "recheck_by": "2026-11-29",
-   "owner": "Steven",
-   "expires": null,
-   "status": "watching",
-   "tripwire": "a public PoC",
-   "smb_match": [
-    "microsoft: edge"
-   ],
-   "edge": false,
-   "remote_access": false,
-   "max_cvss": 4.4,
-   "history": [
-    {
-     "date": "2026-11-21",
-     "rung": 0,
-     "status": "watching",
-     "note": "intake"
-    }
-   ]
-  },
-  {
    "advisory": "https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-incorrect-authorization-vulnerability-in-the-snmp-parameter-of-customized-firmware-for-the-ee5301-00-ethernet-cpe-11-17-2026",
    "name": "zyxel-security-advisory-for-incorrect-authorization-vulnerability-in-the-snmp-parameter-of-customized-firmware-for-the-ee5301-00-ethernet-cpe-11-17-2026",
    "title": "Zyxel (EE5301-00 customized firmware)",
@@ -2893,42 +2801,6 @@
    "edge": true,
    "remote_access": false,
    "max_cvss": 7.5,
-   "history": [
-    {
-     "date": "2026-11-21",
-     "rung": 0,
-     "status": "light duty",
-     "note": "intake"
-    }
-   ]
-  },
-  {
-   "advisory": "connectwise-2026-11-19",
-   "name": "connectwise-2026-11-19",
-   "title": "ConnectWise (Automate)",
-   "cves": [
-    "CVE-2026-131610"
-   ],
-   "cve_count": 1,
-   "kev_cves": [],
-   "day0": "2026-11-19",
-   "added": "2026-11-21",
-   "rung": 0,
-   "label": "Theoretical",
-   "driven_by": "CVE-2026-131610",
-   "window": "72 hours",
-   "due": "2026-11-22",
-   "recheck_by": "2026-11-22",
-   "owner": "Steven",
-   "expires": null,
-   "status": "light duty",
-   "tripwire": "a public PoC",
-   "smb_match": [
-    "connectwise"
-   ],
-   "edge": false,
-   "remote_access": true,
-   "max_cvss": 6.5,
    "history": [
     {
      "date": "2026-11-21",
@@ -3660,6 +3532,42 @@
    "history": [
     {
      "date": "2026-11-24",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "spring-2026-11-30",
+   "name": "spring-2026-11-30",
+   "title": "Spring (Web Services)",
+   "cves": [
+    "CVE-2026-59349"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-11-30",
+   "added": "2026-11-30",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-59349",
+   "window": "normal cycle",
+   "due": "2026-12-30",
+   "recheck_by": "2026-12-30",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "spring"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 5.3,
+   "history": [
+    {
+     "date": "2026-11-30",
      "rung": 0,
      "status": "watching",
      "note": "intake"
@@ -21406,7 +21314,156 @@
     }
    ],
    "closed_on": "2026-11-29"
+  },
+  {
+   "advisory": "chrome-release-2026-10-30",
+   "name": "chrome-release-2026-10-30",
+   "title": "Google release, 2026-10-30",
+   "cves": [
+    "CVE-2026-119260",
+    "CVE-2026-119261",
+    "CVE-2026-119262",
+    "CVE-2026-119263",
+    "CVE-2026-119264",
+    "CVE-2026-119265",
+    "CVE-2026-119266",
+    "CVE-2026-119267",
+    "CVE-2026-119268",
+    "CVE-2026-119269",
+    "CVE-2026-119270",
+    "CVE-2026-119271",
+    "CVE-2026-119272",
+    "CVE-2026-76024",
+    "CVE-2026-76025",
+    "CVE-2026-76026",
+    "CVE-2026-76027",
+    "CVE-2026-76028",
+    "CVE-2026-76029",
+    "CVE-2026-76030",
+    "CVE-2026-76031"
+   ],
+   "cve_count": 21,
+   "kev_cves": [],
+   "day0": "2026-10-30",
+   "added": "2026-11-21",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-76026",
+   "window": "normal cycle",
+   "due": "2026-11-29",
+   "recheck_by": "2026-11-29",
+   "owner": "Steven",
+   "expires": null,
+   "status": "held",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "google: chrome"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 9.6,
+   "history": [
+    {
+     "date": "2026-11-21",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    },
+    {
+     "date": "2026-11-30",
+     "rung": 0,
+     "status": "held",
+     "note": "quiet past its window; deferral held"
+    }
+   ],
+   "closed_on": "2026-11-30"
+  },
+  {
+   "advisory": "microsoft-release-2026-10-30",
+   "name": "microsoft-release-2026-10-30",
+   "title": "Microsoft release, 2026-10-30",
+   "cves": [
+    "CVE-2026-69446"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-10-30",
+   "added": "2026-11-21",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-69446",
+   "window": "normal cycle",
+   "due": "2026-11-29",
+   "recheck_by": "2026-11-29",
+   "owner": "Steven",
+   "expires": null,
+   "status": "held",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "microsoft: edge"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 4.4,
+   "history": [
+    {
+     "date": "2026-11-21",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    },
+    {
+     "date": "2026-11-30",
+     "rung": 0,
+     "status": "held",
+     "note": "quiet past its window; deferral held"
+    }
+   ],
+   "closed_on": "2026-11-30"
+  },
+  {
+   "advisory": "connectwise-2026-11-19",
+   "name": "connectwise-2026-11-19",
+   "title": "ConnectWise (Automate)",
+   "cves": [
+    "CVE-2026-131610"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-11-19",
+   "added": "2026-11-21",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-131610",
+   "window": "72 hours",
+   "due": "2026-11-22",
+   "recheck_by": "2026-11-22",
+   "owner": "Steven",
+   "expires": null,
+   "status": "window passed",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "connectwise"
+   ],
+   "edge": false,
+   "remote_access": true,
+   "max_cvss": 6.5,
+   "history": [
+    {
+     "date": "2026-11-21",
+     "rung": 0,
+     "status": "light duty",
+     "note": "intake"
+    },
+    {
+     "date": "2026-11-30",
+     "rung": 0,
+     "status": "window passed",
+     "note": "7 days past due with no escalation"
+    }
+   ],
+   "closed_on": "2026-11-30"
   }
  ],
- "updated": "2026-11-29"
+ "updated": "2026-11-30"
 }
