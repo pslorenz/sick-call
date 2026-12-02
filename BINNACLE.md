@@ -1,6 +1,6 @@
 # The Binnacle List
 
-Updated 2026-11-30. What came through sick call, and what it means for the plan of the day.
+Updated 2026-12-02. What came through sick call, and what it means for the plan of the day.
 
 sick-call triages; it isn't incident response. Credible signs of compromise in your own environment go to your IR plan, not this list.
 
@@ -16,20 +16,20 @@ Being exploited, or working exploit code is public. Act inside the window.
 
 Nothing public yet, but internet-facing edge or remote-access gear gets a short window anyway. Due dates here are sick-call's defaults. If your contract SLA is shorter, it wins.
 
-- [Zyxel (DX3300-T0 firmware, DX3301-T0 firmware, EX3301-T0 firmware): 2 CVEs](https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-out-of-bounds-write-and-post-authentication-command-injection-vulnerabilities-in-certain-dsl-ethernet-cpe-fiber-onts-and-wireless-extenders-11-17-2026). 7 days, due 2026-11-24 (overdue)
-- [Zyxel (EE5301-00 customized firmware): 1 CVE](https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-incorrect-authorization-vulnerability-in-the-snmp-parameter-of-customized-firmware-for-the-ee5301-00-ethernet-cpe-11-17-2026). 7 days, due 2026-11-24 (overdue)
 - WatchGuard (Dimension): 15 CVEs. 7 days, due 2026-11-26 (overdue)
 - Ubiquiti Inc (UniFi Access Application): 7 CVEs. 7 days, due 2026-11-26 (overdue)
+- [Zyxel (GS1200-10v3 firmware, GS1200-5HPv3 firmware, GS1200-5v3 firmware and 3 more): 6 CVEs](https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-multiple-vulnerabilities-in-gs1200v3-series-switches-12-01-2026). 7 days, due 2026-12-08
+- Mikrotik (RouterOS): 1 CVE. 7 days, due 2026-12-08
 
 ## Escalated (0): in the last 7 days
 
 None.
 
-## On the list (55): watching
+## On the list (57): watching
 
 Deferred to the normal patch cycle and re-scored every day. Any one of them moves up the day a public PoC, working exploit code, or a KEV listing appears.
 
-Rechecks due in the next 7 days: 3.
+Rechecks due in the next 7 days: 5.
 
 ## Sick call commandos (5): the last 90 days
 
@@ -38,14 +38,14 @@ The vendors that keep turning up at sick call. Ranked by short-window bulletins 
 | Vendor | Bulletins | CVEs | Short-window | CVEs on KEV | Median days to KEV |
 | --- | --- | --- | --- | --- | --- |
 | WatchGuard | 11 | 61 | 11 | 0 | - |
-| MikroTik | 8 | 15 | 8 | 3 | 5 |
-| SonicWall | 6 | 20 | 6 | 3 | 1 |
+| MikroTik | 9 | 16 | 9 | 3 | 5 |
 | N-able | 7 | 30 | 6 | 2 | 1.5 |
 | Fortinet | 9 | 123 | 6 | 1 | 0 |
+| Zyxel | 6 | 12 | 6 | 0 | - |
 
 
-## Cleared (27): this week
+## Cleared (28): this week
 
-Deferral held: 17. Window passed: 10. Marked done: 0.
+Deferral held: 16. Window passed: 12. Marked done: 0.
 
 The full record, with every item's history, is in [watchlist.json](watchlist.json).
