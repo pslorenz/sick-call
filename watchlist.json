@@ -3733,6 +3733,230 @@
      "note": "intake"
     }
    ]
+  },
+  {
+   "advisory": "synology-2026-12-03",
+   "name": "synology-2026-12-03",
+   "title": "Synology (Central Management System, MailPlus Server)",
+   "cves": [
+    "CVE-2025-15660",
+    "CVE-2026-13135",
+    "CVE-2026-13136",
+    "CVE-2026-13660",
+    "CVE-2026-16549",
+    "CVE-2026-18919",
+    "CVE-2026-19214",
+    "CVE-2026-19215",
+    "CVE-2026-19216",
+    "CVE-2026-19689",
+    "CVE-2026-19690"
+   ],
+   "cve_count": 11,
+   "kev_cves": [],
+   "day0": "2026-12-03",
+   "added": "2026-12-03",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2025-15660",
+   "window": "normal cycle",
+   "due": "2027-01-02",
+   "recheck_by": "2027-01-02",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "synology"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 10,
+   "history": [
+    {
+     "date": "2026-12-03",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "watchguard-2026-12-02",
+   "name": "watchguard-2026-12-02",
+   "title": "WatchGuard (Endpoint Security)",
+   "cves": [
+    "CVE-2026-137823",
+    "CVE-2026-138697",
+    "CVE-2026-138709",
+    "CVE-2026-138710",
+    "CVE-2026-138711",
+    "CVE-2026-138712",
+    "CVE-2026-138713",
+    "CVE-2026-138714",
+    "CVE-2026-138715",
+    "CVE-2026-138716",
+    "CVE-2026-138717",
+    "CVE-2026-138718",
+    "CVE-2026-138719",
+    "CVE-2026-138720",
+    "CVE-2026-138721",
+    "CVE-2026-138722",
+    "CVE-2026-138723",
+    "CVE-2026-138724",
+    "CVE-2026-138726",
+    "CVE-2026-138727",
+    "CVE-2026-142033",
+    "CVE-2026-142034",
+    "CVE-2026-142035",
+    "CVE-2026-142036",
+    "CVE-2026-142037",
+    "CVE-2026-142038",
+    "CVE-2026-142039",
+    "CVE-2026-142040",
+    "CVE-2026-142041"
+   ],
+   "cve_count": 29,
+   "kev_cves": [],
+   "day0": "2026-12-02",
+   "added": "2026-12-03",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-138710",
+   "window": "7 days",
+   "due": "2026-12-09",
+   "recheck_by": "2026-12-09",
+   "owner": "Steven",
+   "expires": null,
+   "status": "light duty",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "watchguard"
+   ],
+   "edge": true,
+   "remote_access": false,
+   "max_cvss": 9.5,
+   "history": [
+    {
+     "date": "2026-12-03",
+     "rung": 0,
+     "status": "light duty",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1015/",
+   "name": "tv-2026-1015",
+   "title": "TeamViewer (Full Client, Host, Portable)",
+   "cves": [
+    "CVE-2026-111586",
+    "CVE-2026-125686",
+    "CVE-2026-125687",
+    "CVE-2026-125688",
+    "CVE-2026-125689"
+   ],
+   "cve_count": 5,
+   "kev_cves": [],
+   "day0": "2026-12-03",
+   "added": "2026-12-03",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-125689",
+   "window": "72 hours",
+   "due": "2026-12-06",
+   "recheck_by": "2026-12-06",
+   "owner": "Steven",
+   "expires": null,
+   "status": "light duty",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "teamviewer"
+   ],
+   "edge": false,
+   "remote_access": true,
+   "max_cvss": 8.8,
+   "history": [
+    {
+     "date": "2026-12-03",
+     "rung": 0,
+     "status": "light duty",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "synology-2026-12-02",
+   "name": "synology-2026-12-02",
+   "title": "Synology (Secure SignIn Service)",
+   "cves": [
+    "CVE-2026-13615",
+    "CVE-2026-13637",
+    "CVE-2026-141947"
+   ],
+   "cve_count": 3,
+   "kev_cves": [],
+   "day0": "2026-12-02",
+   "added": "2026-12-03",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-141947",
+   "window": "normal cycle",
+   "due": "2027-01-01",
+   "recheck_by": "2027-01-01",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "synology"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 8.5,
+   "history": [
+    {
+     "date": "2026-12-03",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1016/",
+   "name": "tv-2026-1016",
+   "title": "TeamViewer (Remote Management - Backup)",
+   "cves": [
+    "CVE-2026-92373"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-03",
+   "added": "2026-12-03",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-92373",
+   "window": "72 hours",
+   "due": "2026-12-06",
+   "recheck_by": "2026-12-06",
+   "owner": "Steven",
+   "expires": null,
+   "status": "light duty",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "teamviewer"
+   ],
+   "edge": false,
+   "remote_access": true,
+   "max_cvss": 7.5,
+   "history": [
+    {
+     "date": "2026-12-03",
+     "rung": 0,
+     "status": "light duty",
+     "note": "intake"
+    }
+   ]
   }
  ],
  "closed": [
@@ -21712,5 +21936,5 @@
    "closed_on": "2026-12-02"
   }
  ],
- "updated": "2026-12-02"
+ "updated": "2026-12-03"
 }
