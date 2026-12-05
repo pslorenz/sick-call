@@ -1,6 +1,6 @@
 # The Binnacle List
 
-Updated 2026-12-04. What came through sick call, and what it means for the plan of the day.
+Updated 2026-12-05. What came through sick call, and what it means for the plan of the day.
 
 sick-call triages; it isn't incident response. Credible signs of compromise in your own environment go to your IR plan, not this list.
 
@@ -30,7 +30,7 @@ None.
 
 Deferred to the normal patch cycle and re-scored every day. Any one of them moves up the day a public PoC, working exploit code, or a KEV listing appears.
 
-Rechecks due in the next 7 days: 8.
+Rechecks due in the next 7 days: 9.
 
 ## Sick call commandos (5): the last 90 days
 
@@ -39,14 +39,14 @@ The vendors that keep turning up at sick call. Ranked by short-window bulletins 
 | Vendor | Bulletins | CVEs | Short-window | CVEs on KEV | Median days to KEV |
 | --- | --- | --- | --- | --- | --- |
 | WatchGuard | 12 | 90 | 12 | 0 | - |
-| MikroTik | 9 | 16 | 9 | 3 | 5 |
-| N-able | 7 | 30 | 6 | 2 | 1.5 |
+| MikroTik | 8 | 10 | 8 | 0 | - |
 | Fortinet | 9 | 123 | 6 | 1 | 0 |
 | Zyxel | 6 | 12 | 6 | 0 | - |
+| N-able | 6 | 28 | 5 | 2 | 1.5 |
 
 
-## Cleared (23): this week
+## Cleared (17): this week
 
-Deferral held: 15. Window passed: 8. Marked done: 0.
+Deferral held: 10. Window passed: 7. Marked done: 0.
 
 The full record, with every item's history, is in [watchlist.json](watchlist.json).
