@@ -1797,42 +1797,6 @@
    ]
   },
   {
-   "advisory": "microsoft-release-2026-11-06",
-   "name": "microsoft-release-2026-11-06",
-   "title": "Microsoft release, 2026-11-06",
-   "cves": [
-    "CVE-2026-109469"
-   ],
-   "cve_count": 1,
-   "kev_cves": [],
-   "day0": "2026-11-06",
-   "added": "2026-11-21",
-   "rung": 0,
-   "label": "Theoretical",
-   "driven_by": "CVE-2026-109469",
-   "window": "normal cycle",
-   "due": "2026-12-06",
-   "recheck_by": "2026-12-06",
-   "owner": "Steven",
-   "expires": null,
-   "status": "watching",
-   "tripwire": "a public PoC",
-   "smb_match": [
-    "microsoft: entra"
-   ],
-   "edge": false,
-   "remote_access": false,
-   "max_cvss": 10,
-   "history": [
-    {
-     "date": "2026-11-21",
-     "rung": 0,
-     "status": "watching",
-     "note": "intake"
-    }
-   ]
-  },
-  {
    "advisory": "chrome-release-2026-11-17",
    "name": "chrome-release-2026-11-17",
    "title": "Google release, 2026-11-17",
@@ -3637,6 +3601,296 @@
    "history": [
     {
      "date": "2026-12-04",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "CVE-2026-138296",
+   "name": "CVE-2026-138296",
+   "title": "7-Zip; p7zip; p7zip-project p7zip",
+   "cves": [
+    "CVE-2026-138296"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-07",
+   "added": "2026-12-07",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-138296",
+   "window": "normal cycle",
+   "due": "2027-01-06",
+   "recheck_by": "2027-01-06",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "7-zip"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 8.5,
+   "history": [
+    {
+     "date": "2026-12-07",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "microsoft-release-2026-12-07",
+   "name": "microsoft-release-2026-12-07",
+   "title": "Microsoft release, 2026-12-07",
+   "cves": [
+    "CVE-2026-145693"
+   ],
+   "cve_count": 1,
+   "kev_cves": [
+    "CVE-2026-145693"
+   ],
+   "day0": "2026-12-07",
+   "added": "2026-12-07",
+   "rung": 4,
+   "label": "Exploited",
+   "driven_by": "CVE-2026-145693",
+   "window": "24 hours",
+   "due": "2026-12-08",
+   "recheck_by": "2026-12-08",
+   "owner": "Steven",
+   "expires": null,
+   "status": "needs action",
+   "tripwire": "a scanning feed showing mass targeting, or KEV ransomware use",
+   "smb_match": [
+    "microsoft: exchange"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 9.3,
+   "history": [
+    {
+     "date": "2026-12-07",
+     "rung": 4,
+     "status": "needs action",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+   "name": "tv-2026-1017",
+   "title": "TeamViewer (Android TeamViewerSDK, Assist AR (Pilot), Assist AR Smartglasses and 14 more)",
+   "cves": [
+    "CVE-2026-125690"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-07",
+   "added": "2026-12-07",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-125690",
+   "window": "72 hours",
+   "due": "2026-12-10",
+   "recheck_by": "2026-12-10",
+   "owner": "Steven",
+   "expires": null,
+   "status": "light duty",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "teamviewer"
+   ],
+   "edge": false,
+   "remote_access": true,
+   "max_cvss": 10,
+   "history": [
+    {
+     "date": "2026-12-07",
+     "rung": 0,
+     "status": "light duty",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "CVE-2026-139949",
+   "name": "CVE-2026-139949",
+   "title": "7-Zip; p7zip; p7zip-project p7zip",
+   "cves": [
+    "CVE-2026-139949"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-07",
+   "added": "2026-12-07",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-139949",
+   "window": "normal cycle",
+   "due": "2027-01-06",
+   "recheck_by": "2027-01-06",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "7-zip"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 6.8,
+   "history": [
+    {
+     "date": "2026-12-07",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "CVE-2026-139950",
+   "name": "CVE-2026-139950",
+   "title": "7-Zip; p7zip; p7zip-project p7zip",
+   "cves": [
+    "CVE-2026-139950"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-07",
+   "added": "2026-12-07",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-139950",
+   "window": "normal cycle",
+   "due": "2027-01-06",
+   "recheck_by": "2027-01-06",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "7-zip"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 4.8,
+   "history": [
+    {
+     "date": "2026-12-07",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "CVE-2026-139948",
+   "name": "CVE-2026-139948",
+   "title": "7-Zip; p7zip; p7zip-project p7zip",
+   "cves": [
+    "CVE-2026-139948"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-07",
+   "added": "2026-12-07",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-139948",
+   "window": "normal cycle",
+   "due": "2027-01-06",
+   "recheck_by": "2027-01-06",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "7-zip"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 6.9,
+   "history": [
+    {
+     "date": "2026-12-07",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "CVE-2026-139951",
+   "name": "CVE-2026-139951",
+   "title": "7-Zip; p7zip; p7zip-project p7zip",
+   "cves": [
+    "CVE-2026-139951"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-07",
+   "added": "2026-12-07",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-139951",
+   "window": "normal cycle",
+   "due": "2027-01-06",
+   "recheck_by": "2027-01-06",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "7-zip"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 4.8,
+   "history": [
+    {
+     "date": "2026-12-07",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "CVE-2026-139947",
+   "name": "CVE-2026-139947",
+   "title": "7-Zip; p7zip; p7zip-project p7zip",
+   "cves": [
+    "CVE-2026-139947"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-07",
+   "added": "2026-12-07",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-139947",
+   "window": "normal cycle",
+   "due": "2027-01-06",
+   "recheck_by": "2027-01-06",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "7-zip"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 8.5,
+   "history": [
+    {
+     "date": "2026-12-07",
      "rung": 0,
      "status": "watching",
      "note": "intake"
@@ -22025,7 +22279,50 @@
     }
    ],
    "closed_on": "2026-12-04"
+  },
+  {
+   "advisory": "microsoft-release-2026-11-06",
+   "name": "microsoft-release-2026-11-06",
+   "title": "Microsoft release, 2026-11-06",
+   "cves": [
+    "CVE-2026-109469"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-11-06",
+   "added": "2026-11-21",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-109469",
+   "window": "normal cycle",
+   "due": "2026-12-06",
+   "recheck_by": "2026-12-06",
+   "owner": "Steven",
+   "expires": null,
+   "status": "held",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "microsoft: entra"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 10,
+   "history": [
+    {
+     "date": "2026-11-21",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    },
+    {
+     "date": "2026-12-07",
+     "rung": 0,
+     "status": "held",
+     "note": "quiet past its window; deferral held"
+    }
+   ],
+   "closed_on": "2026-12-07"
   }
  ],
- "updated": "2026-12-06"
+ "updated": "2026-12-07"
 }
