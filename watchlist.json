@@ -760,68 +760,6 @@
    ]
   },
   {
-   "advisory": "synology-2026-11-12",
-   "name": "synology-2026-11-12",
-   "title": "Synology (DiskStation Manager (DSM))",
-   "cves": [
-    "CVE-2026-124993",
-    "CVE-2026-13656",
-    "CVE-2026-13672",
-    "CVE-2026-15198",
-    "CVE-2026-15201",
-    "CVE-2026-16550",
-    "CVE-2026-18596",
-    "CVE-2026-18633",
-    "CVE-2026-18792",
-    "CVE-2026-19048",
-    "CVE-2026-19414",
-    "CVE-2026-19833",
-    "CVE-2026-74850",
-    "CVE-2026-74857",
-    "CVE-2026-75785",
-    "CVE-2026-76954",
-    "CVE-2026-77738",
-    "CVE-2026-81557",
-    "CVE-2026-81558",
-    "CVE-2026-81559",
-    "CVE-2026-81584",
-    "CVE-2026-85098",
-    "CVE-2026-85101",
-    "CVE-2026-86343",
-    "CVE-2026-87801",
-    "CVE-2026-88266",
-    "CVE-2026-92379"
-   ],
-   "cve_count": 27,
-   "kev_cves": [],
-   "day0": "2026-11-12",
-   "added": "2026-11-21",
-   "rung": 0,
-   "label": "Theoretical",
-   "driven_by": "CVE-2026-88266",
-   "window": "normal cycle",
-   "due": "2026-12-12",
-   "recheck_by": "2026-12-12",
-   "owner": "Steven",
-   "expires": null,
-   "status": "watching",
-   "tripwire": "a public PoC",
-   "smb_match": [
-    "synology"
-   ],
-   "edge": false,
-   "remote_access": false,
-   "max_cvss": 9.8,
-   "history": [
-    {
-     "date": "2026-11-21",
-     "rung": 0,
-     "status": "watching",
-     "note": "intake"
-    }
-   ]
-  },
-  {
    "advisory": "https://lists.apache.org/thread.html/dtgwcln115k2tdjj2kxctlwq3584qgj8",
    "name": "dtgwcln115k2tdjj2kxctlwq3584qgj8",
    "title": "Apache Software Foundation (Apache Tomcat)",
@@ -6223,6 +6161,42 @@
      "date": "2026-12-11",
      "rung": 0,
      "status": "light duty",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "automattic-2026-12-12",
+   "name": "automattic-2026-12-12",
+   "title": "automattic (Jetpack \u2013 AI Agents & MCP, Security, Backup & Analytics)",
+   "cves": [
+    "CVE-2026-76575"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-12",
+   "added": "2026-12-13",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-76575",
+   "window": "normal cycle",
+   "due": "2027-01-11",
+   "recheck_by": "2027-01-11",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "automattic: jetpack"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 6.4,
+   "history": [
+    {
+     "date": "2026-12-13",
+     "rung": 0,
+     "status": "watching",
      "note": "intake"
     }
    ]
@@ -25209,7 +25183,76 @@
     }
    ],
    "closed_on": "2026-12-12"
+  },
+  {
+   "advisory": "synology-2026-11-12",
+   "name": "synology-2026-11-12",
+   "title": "Synology (DiskStation Manager (DSM))",
+   "cves": [
+    "CVE-2026-124993",
+    "CVE-2026-13656",
+    "CVE-2026-13672",
+    "CVE-2026-15198",
+    "CVE-2026-15201",
+    "CVE-2026-16550",
+    "CVE-2026-18596",
+    "CVE-2026-18633",
+    "CVE-2026-18792",
+    "CVE-2026-19048",
+    "CVE-2026-19414",
+    "CVE-2026-19833",
+    "CVE-2026-74850",
+    "CVE-2026-74857",
+    "CVE-2026-75785",
+    "CVE-2026-76954",
+    "CVE-2026-77738",
+    "CVE-2026-81557",
+    "CVE-2026-81558",
+    "CVE-2026-81559",
+    "CVE-2026-81584",
+    "CVE-2026-85098",
+    "CVE-2026-85101",
+    "CVE-2026-86343",
+    "CVE-2026-87801",
+    "CVE-2026-88266",
+    "CVE-2026-92379"
+   ],
+   "cve_count": 27,
+   "kev_cves": [],
+   "day0": "2026-11-12",
+   "added": "2026-11-21",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-88266",
+   "window": "normal cycle",
+   "due": "2026-12-12",
+   "recheck_by": "2026-12-12",
+   "owner": "Steven",
+   "expires": null,
+   "status": "held",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "synology"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 9.8,
+   "history": [
+    {
+     "date": "2026-11-21",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    },
+    {
+     "date": "2026-12-13",
+     "rung": 0,
+     "status": "held",
+     "note": "quiet past its window; deferral held"
+    }
+   ],
+   "closed_on": "2026-12-13"
   }
  ],
- "updated": "2026-12-12"
+ "updated": "2026-12-13"
 }

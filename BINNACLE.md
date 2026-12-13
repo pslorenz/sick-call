@@ -1,6 +1,6 @@
 # The Binnacle List
 
-Updated 2026-12-12. What came through sick call, and what it means for the plan of the day.
+Updated 2026-12-13. What came through sick call, and what it means for the plan of the day.
 
 sick-call triages; it isn't incident response. Credible signs of compromise in your own environment go to your IR plan, not this list.
 
@@ -13,8 +13,8 @@ Being exploited, or working exploit code is public. Act inside the window.
 | Microsoft release, 2026-12-07: 1 CVE | 4 Exploited | 24 hours | 2026-12-08 (overdue) | CVE-2026-145693 |
 | Microsoft release, 2026-12-08: 1324 CVEs | 5 Mass targeting | now, hours not days | 2026-12-11 (overdue) | CVE-2026-142748 |
 | Microsoft release, 2026-12-10: 2 CVEs | 4 Exploited | 24 hours | 2026-12-11 (overdue) | CVE-2026-105519 |
-| Fortinet (FortiAnalyzer, FortiAnalyzer Cloud, FortiAuthenticator and 9 more): 17 CVEs | 4 Exploited | 24 hours | 2026-12-12 | CVE-2026-147577 |
-| Palo Alto Networks (Cloud NGFW, Idira PAM Self-Hosted, Idira Secrets Manager and 2 more): 12 CVEs | 4 Exploited | 24 hours | 2026-12-12 | CVE-2026-0342 |
+| Fortinet (FortiAnalyzer, FortiAnalyzer Cloud, FortiAuthenticator and 9 more): 17 CVEs | 4 Exploited | 24 hours | 2026-12-12 (overdue) | CVE-2026-147577 |
+| Palo Alto Networks (Cloud NGFW, Idira PAM Self-Hosted, Idira Secrets Manager and 2 more): 12 CVEs | 4 Exploited | 24 hours | 2026-12-12 (overdue) | CVE-2026-0342 |
 
 ## Light duty (12): patch by the due date (or your SLA, if sooner)
 
@@ -26,7 +26,7 @@ Nothing public yet, but internet-facing edge or remote-access gear gets a short 
 - Mikrotik (RouterOS): 1 CVE. 7 days, due 2026-12-08 (overdue)
 - WatchGuard (Endpoint Security): 29 CVEs. 7 days, due 2026-12-09 (overdue)
 - [TeamViewer (Android TeamViewerSDK, Assist AR (Pilot), Assist AR Smartglasses and 14 more): 1 CVE](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/). 72 hours, due 2026-12-10 (overdue)
-- N-able (N-central): 8 CVEs. 72 hours, due 2026-12-12
+- N-able (N-central): 8 CVEs. 72 hours, due 2026-12-12 (overdue)
 - WatchGuard (Fireware OS, System Manager): 46 CVEs. 7 days, due 2026-12-15
 - Fortinet (FortiAnalyzer, FortiManager): 1 CVE. 7 days, due 2026-12-15
 - [Zyxel (NR2101 firmware): 2 CVEs](https://www.zyxel.com/service-provider/global/en/end-of-life). 7 days, due 2026-12-15
@@ -58,8 +58,8 @@ The vendors that keep turning up at sick call. Ranked by short-window bulletins 
 | TeamViewer | 6 | 21 | 6 | 0 | - |
 
 
-## Cleared (9): this week
+## Cleared (10): this week
 
-Deferral held: 8. Window passed: 1. Marked done: 0.
+Deferral held: 9. Window passed: 1. Marked done: 0.
 
 The full record, with every item's history, is in [watchlist.json](watchlist.json).
