@@ -1880,42 +1880,6 @@
    ]
   },
   {
-   "advisory": "automattic-2026-11-13",
-   "name": "automattic-2026-11-13",
-   "title": "Automattic (WooCommerce)",
-   "cves": [
-    "CVE-2026-125801"
-   ],
-   "cve_count": 1,
-   "kev_cves": [],
-   "day0": "2026-11-13",
-   "added": "2026-11-21",
-   "rung": 0,
-   "label": "Theoretical",
-   "driven_by": "CVE-2026-125801",
-   "window": "normal cycle",
-   "due": "2026-12-13",
-   "recheck_by": "2026-12-13",
-   "owner": "Steven",
-   "expires": null,
-   "status": "watching",
-   "tripwire": "a public PoC",
-   "smb_match": [
-    "automattic: woocommerce"
-   ],
-   "edge": false,
-   "remote_access": false,
-   "max_cvss": 6.5,
-   "history": [
-    {
-     "date": "2026-11-21",
-     "rung": 0,
-     "status": "watching",
-     "note": "intake"
-    }
-   ]
-  },
-  {
    "advisory": "https://lists.apache.org/thread.html/xfm33r26trsr90v71wr9hcpv0gvt6l9m",
    "name": "xfm33r26trsr90v71wr9hcpv0gvt6l9m",
    "title": "Apache Software Foundation (Apache Tomcat)",
@@ -2868,46 +2832,6 @@
    ]
   },
   {
-   "advisory": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1015/",
-   "name": "tv-2026-1015",
-   "title": "TeamViewer (Full Client, Host, Portable)",
-   "cves": [
-    "CVE-2026-111586",
-    "CVE-2026-125686",
-    "CVE-2026-125687",
-    "CVE-2026-125688",
-    "CVE-2026-125689"
-   ],
-   "cve_count": 5,
-   "kev_cves": [],
-   "day0": "2026-12-03",
-   "added": "2026-12-03",
-   "rung": 0,
-   "label": "Theoretical",
-   "driven_by": "CVE-2026-125689",
-   "window": "72 hours",
-   "due": "2026-12-06",
-   "recheck_by": "2026-12-06",
-   "owner": "Steven",
-   "expires": null,
-   "status": "light duty",
-   "tripwire": "a public PoC",
-   "smb_match": [
-    "teamviewer"
-   ],
-   "edge": false,
-   "remote_access": true,
-   "max_cvss": 8.8,
-   "history": [
-    {
-     "date": "2026-12-03",
-     "rung": 0,
-     "status": "light duty",
-     "note": "intake"
-    }
-   ]
-  },
-  {
    "advisory": "synology-2026-12-02",
    "name": "synology-2026-12-02",
    "title": "Synology (Secure SignIn Service)",
@@ -2941,42 +2865,6 @@
      "date": "2026-12-03",
      "rung": 0,
      "status": "watching",
-     "note": "intake"
-    }
-   ]
-  },
-  {
-   "advisory": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1016/",
-   "name": "tv-2026-1016",
-   "title": "TeamViewer (Remote Management - Backup)",
-   "cves": [
-    "CVE-2026-92373"
-   ],
-   "cve_count": 1,
-   "kev_cves": [],
-   "day0": "2026-12-03",
-   "added": "2026-12-03",
-   "rung": 0,
-   "label": "Theoretical",
-   "driven_by": "CVE-2026-92373",
-   "window": "72 hours",
-   "due": "2026-12-06",
-   "recheck_by": "2026-12-06",
-   "owner": "Steven",
-   "expires": null,
-   "status": "light duty",
-   "tripwire": "a public PoC",
-   "smb_match": [
-    "teamviewer"
-   ],
-   "edge": false,
-   "remote_access": true,
-   "max_cvss": 7.5,
-   "history": [
-    {
-     "date": "2026-12-03",
-     "rung": 0,
-     "status": "light duty",
      "note": "intake"
     }
    ]
@@ -25252,7 +25140,140 @@
     }
    ],
    "closed_on": "2026-12-13"
+  },
+  {
+   "advisory": "automattic-2026-11-13",
+   "name": "automattic-2026-11-13",
+   "title": "Automattic (WooCommerce)",
+   "cves": [
+    "CVE-2026-125801"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-11-13",
+   "added": "2026-11-21",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-125801",
+   "window": "normal cycle",
+   "due": "2026-12-13",
+   "recheck_by": "2026-12-13",
+   "owner": "Steven",
+   "expires": null,
+   "status": "held",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "automattic: woocommerce"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 6.5,
+   "history": [
+    {
+     "date": "2026-11-21",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    },
+    {
+     "date": "2026-12-14",
+     "rung": 0,
+     "status": "held",
+     "note": "quiet past its window; deferral held"
+    }
+   ],
+   "closed_on": "2026-12-14"
+  },
+  {
+   "advisory": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1015/",
+   "name": "tv-2026-1015",
+   "title": "TeamViewer (Full Client, Host, Portable)",
+   "cves": [
+    "CVE-2026-111586",
+    "CVE-2026-125686",
+    "CVE-2026-125687",
+    "CVE-2026-125688",
+    "CVE-2026-125689"
+   ],
+   "cve_count": 5,
+   "kev_cves": [],
+   "day0": "2026-12-03",
+   "added": "2026-12-03",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-125689",
+   "window": "72 hours",
+   "due": "2026-12-06",
+   "recheck_by": "2026-12-06",
+   "owner": "Steven",
+   "expires": null,
+   "status": "window passed",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "teamviewer"
+   ],
+   "edge": false,
+   "remote_access": true,
+   "max_cvss": 8.8,
+   "history": [
+    {
+     "date": "2026-12-03",
+     "rung": 0,
+     "status": "light duty",
+     "note": "intake"
+    },
+    {
+     "date": "2026-12-14",
+     "rung": 0,
+     "status": "window passed",
+     "note": "7 days past due with no escalation"
+    }
+   ],
+   "closed_on": "2026-12-14"
+  },
+  {
+   "advisory": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1016/",
+   "name": "tv-2026-1016",
+   "title": "TeamViewer (Remote Management - Backup)",
+   "cves": [
+    "CVE-2026-92373"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-03",
+   "added": "2026-12-03",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-92373",
+   "window": "72 hours",
+   "due": "2026-12-06",
+   "recheck_by": "2026-12-06",
+   "owner": "Steven",
+   "expires": null,
+   "status": "window passed",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "teamviewer"
+   ],
+   "edge": false,
+   "remote_access": true,
+   "max_cvss": 7.5,
+   "history": [
+    {
+     "date": "2026-12-03",
+     "rung": 0,
+     "status": "light duty",
+     "note": "intake"
+    },
+    {
+     "date": "2026-12-14",
+     "rung": 0,
+     "status": "window passed",
+     "note": "7 days past due with no escalation"
+    }
+   ],
+   "closed_on": "2026-12-14"
   }
  ],
- "updated": "2026-12-13"
+ "updated": "2026-12-14"
 }
