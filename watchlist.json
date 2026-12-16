@@ -5072,6 +5072,7 @@
    ],
    "cve_count": 17,
    "kev_cves": [
+    "CVE-2026-142383",
     "CVE-2026-147577"
    ],
    "day0": "2026-12-09",
@@ -5104,6 +5105,12 @@
      "rung": 4,
      "status": "needs action",
      "note": "escalated from rung 0"
+    },
+    {
+     "date": "2026-12-16",
+     "rung": 4,
+     "status": "needs action",
+     "note": "now on KEV: CVE-2026-142383"
     }
    ]
   },
@@ -7407,6 +7414,124 @@
      "date": "2026-12-16",
      "rung": 0,
      "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "https://lists.apache.org/thread.html/9h2rs79qtfkqwj4sbxw5fph06rq7wljq",
+   "name": "9h2rs79qtfkqwj4sbxw5fph06rq7wljq",
+   "title": "Apache Software Foundation (Apache Tomcat)",
+   "cves": [
+    "CVE-2026-136824"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-16",
+   "added": "2026-12-16",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-136824",
+   "window": "normal cycle",
+   "due": "2027-01-15",
+   "recheck_by": "2027-01-15",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "apache software foundation: tomcat"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 0,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "cisco-2026-12-16",
+   "name": "cisco-2026-12-16",
+   "title": "Cisco (Secure Firewall Adaptive Security Appliance (ASA) Software, Secure Firewall Threat Defense (FTD) Software)",
+   "cves": [
+    "CVE-2026-131524",
+    "CVE-2026-131525",
+    "CVE-2026-131526",
+    "CVE-2026-131527",
+    "CVE-2026-131529"
+   ],
+   "cve_count": 5,
+   "kev_cves": [
+    "CVE-2026-131524"
+   ],
+   "day0": "2026-12-16",
+   "added": "2026-12-16",
+   "rung": 4,
+   "label": "Exploited",
+   "driven_by": "CVE-2026-131524",
+   "window": "24 hours",
+   "due": "2026-12-17",
+   "recheck_by": "2026-12-17",
+   "owner": "Steven",
+   "expires": null,
+   "status": "needs action",
+   "tripwire": "a scanning feed showing mass targeting, or KEV ransomware use",
+   "smb_match": [
+    "cisco: asa"
+   ],
+   "edge": true,
+   "remote_access": false,
+   "max_cvss": 10,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rung": 4,
+     "status": "needs action",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "watchguard-2026-12-16",
+   "name": "watchguard-2026-12-16",
+   "title": "WatchGuard (Agent)",
+   "cves": [
+    "CVE-2026-139946",
+    "CVE-2026-139959",
+    "CVE-2026-139960",
+    "CVE-2026-139961",
+    "CVE-2026-139962"
+   ],
+   "cve_count": 5,
+   "kev_cves": [],
+   "day0": "2026-12-16",
+   "added": "2026-12-16",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-139962",
+   "window": "7 days",
+   "due": "2026-12-23",
+   "recheck_by": "2026-12-23",
+   "owner": "Steven",
+   "expires": null,
+   "status": "light duty",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "watchguard"
+   ],
+   "edge": true,
+   "remote_access": false,
+   "max_cvss": 8.5,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rung": 0,
+     "status": "light duty",
      "note": "intake"
     }
    ]
