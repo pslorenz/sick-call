@@ -2489,47 +2489,6 @@
    ]
   },
   {
-   "advisory": "https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-multiple-vulnerabilities-in-gs1200v3-series-switches-12-01-2026",
-   "name": "zyxel-security-advisory-for-multiple-vulnerabilities-in-gs1200v3-series-switches-12-01-2026",
-   "title": "Zyxel (GS1200-10v3 firmware, GS1200-5HPv3 firmware, GS1200-5v3 firmware and 3 more)",
-   "cves": [
-    "CVE-2026-109099",
-    "CVE-2026-109100",
-    "CVE-2026-109101",
-    "CVE-2026-109102",
-    "CVE-2026-109103",
-    "CVE-2026-109104"
-   ],
-   "cve_count": 6,
-   "kev_cves": [],
-   "day0": "2026-12-01",
-   "added": "2026-12-02",
-   "rung": 0,
-   "label": "Theoretical",
-   "driven_by": "CVE-2026-109104",
-   "window": "7 days",
-   "due": "2026-12-08",
-   "recheck_by": "2026-12-08",
-   "owner": "Steven",
-   "expires": null,
-   "status": "light duty",
-   "tripwire": "a public PoC",
-   "smb_match": [
-    "zyxel"
-   ],
-   "edge": true,
-   "remote_access": false,
-   "max_cvss": 8.8,
-   "history": [
-    {
-     "date": "2026-12-02",
-     "rung": 0,
-     "status": "light duty",
-     "note": "intake"
-    }
-   ]
-  },
-  {
    "advisory": "https://github.com/php-censor/php-censor/security/advisories/GHSA-xm7w-c2w4-fg9q",
    "name": "GHSA-xm7w-c2w4-fg9q",
    "title": "php-censor (PHP Censor)",
@@ -2681,42 +2640,6 @@
      "date": "2026-12-02",
      "rung": 0,
      "status": "watching",
-     "note": "intake"
-    }
-   ]
-  },
-  {
-   "advisory": "mikrotik-2026-12-01",
-   "name": "mikrotik-2026-12-01",
-   "title": "Mikrotik (RouterOS)",
-   "cves": [
-    "CVE-2026-67280"
-   ],
-   "cve_count": 1,
-   "kev_cves": [],
-   "day0": "2026-12-01",
-   "added": "2026-12-02",
-   "rung": 0,
-   "label": "Theoretical",
-   "driven_by": "CVE-2026-67280",
-   "window": "7 days",
-   "due": "2026-12-08",
-   "recheck_by": "2026-12-08",
-   "owner": "Steven",
-   "expires": null,
-   "status": "light duty",
-   "tripwire": "a public PoC",
-   "smb_match": [
-    "mikrotik"
-   ],
-   "edge": true,
-   "remote_access": false,
-   "max_cvss": 6,
-   "history": [
-    {
-     "date": "2026-12-02",
-     "rung": 0,
-     "status": "light duty",
      "note": "intake"
     }
    ]
@@ -6488,6 +6411,1000 @@
    "history": [
     {
      "date": "2026-12-15",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "https://lists.apache.org/thread.html/rmkwp7pmbqxsl9ocp031g36c4f2ktnvw",
+   "name": "rmkwp7pmbqxsl9ocp031g36c4f2ktnvw",
+   "title": "Apache Software Foundation (Apache Tomcat)",
+   "cves": [
+    "CVE-2026-138046"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-15",
+   "added": "2026-12-16",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-138046",
+   "window": "normal cycle",
+   "due": "2027-01-14",
+   "recheck_by": "2027-01-14",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "apache software foundation: tomcat"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 0,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "chrome-release-2026-12-15",
+   "name": "chrome-release-2026-12-15",
+   "title": "Google release, 2026-12-15",
+   "cves": [
+    "CVE-2026-153096",
+    "CVE-2026-153097",
+    "CVE-2026-153098",
+    "CVE-2026-153099",
+    "CVE-2026-153100",
+    "CVE-2026-153101",
+    "CVE-2026-153102",
+    "CVE-2026-153103",
+    "CVE-2026-153104",
+    "CVE-2026-153105",
+    "CVE-2026-153106",
+    "CVE-2026-153107",
+    "CVE-2026-153108",
+    "CVE-2026-153109",
+    "CVE-2026-153110",
+    "CVE-2026-153111",
+    "CVE-2026-153112",
+    "CVE-2026-153113",
+    "CVE-2026-153114",
+    "CVE-2026-153115",
+    "CVE-2026-153116",
+    "CVE-2026-153117",
+    "CVE-2026-153118",
+    "CVE-2026-153119",
+    "CVE-2026-153120",
+    "CVE-2026-153121",
+    "CVE-2026-153122",
+    "CVE-2026-153123",
+    "CVE-2026-153124",
+    "CVE-2026-153125",
+    "CVE-2026-153126",
+    "CVE-2026-153127",
+    "CVE-2026-153128",
+    "CVE-2026-153129",
+    "CVE-2026-153130",
+    "CVE-2026-153131",
+    "CVE-2026-153132",
+    "CVE-2026-153133",
+    "CVE-2026-153134",
+    "CVE-2026-153135",
+    "CVE-2026-153136",
+    "CVE-2026-153137",
+    "CVE-2026-153138",
+    "CVE-2026-153139",
+    "CVE-2026-153140",
+    "CVE-2026-153141",
+    "CVE-2026-153142",
+    "CVE-2026-153143",
+    "CVE-2026-153144",
+    "CVE-2026-153145",
+    "CVE-2026-153146",
+    "CVE-2026-153147",
+    "CVE-2026-153148",
+    "CVE-2026-153149",
+    "CVE-2026-153150",
+    "CVE-2026-153151",
+    "CVE-2026-153152",
+    "CVE-2026-153153",
+    "CVE-2026-153154",
+    "CVE-2026-153155",
+    "CVE-2026-153156",
+    "CVE-2026-153157",
+    "CVE-2026-153158",
+    "CVE-2026-153159",
+    "CVE-2026-153160",
+    "CVE-2026-153161",
+    "CVE-2026-153162",
+    "CVE-2026-153163",
+    "CVE-2026-153164",
+    "CVE-2026-153165",
+    "CVE-2026-153166",
+    "CVE-2026-153167",
+    "CVE-2026-153168",
+    "CVE-2026-153169",
+    "CVE-2026-153170",
+    "CVE-2026-153171",
+    "CVE-2026-153172",
+    "CVE-2026-153173",
+    "CVE-2026-153174",
+    "CVE-2026-153175",
+    "CVE-2026-153176",
+    "CVE-2026-153177",
+    "CVE-2026-153178",
+    "CVE-2026-153179",
+    "CVE-2026-153180",
+    "CVE-2026-153181",
+    "CVE-2026-153182",
+    "CVE-2026-153183",
+    "CVE-2026-153184",
+    "CVE-2026-153185",
+    "CVE-2026-153186",
+    "CVE-2026-153187",
+    "CVE-2026-153188",
+    "CVE-2026-153189",
+    "CVE-2026-153190",
+    "CVE-2026-153191",
+    "CVE-2026-153192",
+    "CVE-2026-153193",
+    "CVE-2026-153194",
+    "CVE-2026-153195",
+    "CVE-2026-153196",
+    "CVE-2026-153197",
+    "CVE-2026-153198",
+    "CVE-2026-153199",
+    "CVE-2026-153200",
+    "CVE-2026-153201",
+    "CVE-2026-153202",
+    "CVE-2026-153203",
+    "CVE-2026-153204",
+    "CVE-2026-153205",
+    "CVE-2026-153206",
+    "CVE-2026-153207",
+    "CVE-2026-153208",
+    "CVE-2026-153209",
+    "CVE-2026-153210",
+    "CVE-2026-153211",
+    "CVE-2026-153212",
+    "CVE-2026-153213",
+    "CVE-2026-153214",
+    "CVE-2026-153215",
+    "CVE-2026-153216",
+    "CVE-2026-153217",
+    "CVE-2026-153218",
+    "CVE-2026-153219",
+    "CVE-2026-153220",
+    "CVE-2026-153221",
+    "CVE-2026-153222",
+    "CVE-2026-153223",
+    "CVE-2026-153224",
+    "CVE-2026-153225",
+    "CVE-2026-153226",
+    "CVE-2026-153227",
+    "CVE-2026-153228",
+    "CVE-2026-153229",
+    "CVE-2026-153230",
+    "CVE-2026-153231",
+    "CVE-2026-153232",
+    "CVE-2026-153233",
+    "CVE-2026-153234",
+    "CVE-2026-153235",
+    "CVE-2026-153236",
+    "CVE-2026-153237",
+    "CVE-2026-153238",
+    "CVE-2026-153239",
+    "CVE-2026-153240",
+    "CVE-2026-153241",
+    "CVE-2026-153242",
+    "CVE-2026-153243",
+    "CVE-2026-153244",
+    "CVE-2026-153245",
+    "CVE-2026-153246",
+    "CVE-2026-153247",
+    "CVE-2026-153248",
+    "CVE-2026-153249",
+    "CVE-2026-153250",
+    "CVE-2026-153251",
+    "CVE-2026-153252",
+    "CVE-2026-153253",
+    "CVE-2026-153254",
+    "CVE-2026-153255",
+    "CVE-2026-153256",
+    "CVE-2026-153257",
+    "CVE-2026-153258",
+    "CVE-2026-153259",
+    "CVE-2026-153260",
+    "CVE-2026-153261",
+    "CVE-2026-153262",
+    "CVE-2026-153263",
+    "CVE-2026-153264",
+    "CVE-2026-153265",
+    "CVE-2026-153266",
+    "CVE-2026-153267",
+    "CVE-2026-153268",
+    "CVE-2026-153269",
+    "CVE-2026-153270",
+    "CVE-2026-153271",
+    "CVE-2026-153272",
+    "CVE-2026-153273",
+    "CVE-2026-153274",
+    "CVE-2026-153275",
+    "CVE-2026-153276",
+    "CVE-2026-153277",
+    "CVE-2026-153278",
+    "CVE-2026-153279",
+    "CVE-2026-153280",
+    "CVE-2026-153281",
+    "CVE-2026-153282",
+    "CVE-2026-153283",
+    "CVE-2026-153284",
+    "CVE-2026-153285",
+    "CVE-2026-153286",
+    "CVE-2026-153287",
+    "CVE-2026-153288",
+    "CVE-2026-153289",
+    "CVE-2026-153290",
+    "CVE-2026-153291",
+    "CVE-2026-153292",
+    "CVE-2026-153293",
+    "CVE-2026-153294",
+    "CVE-2026-153295",
+    "CVE-2026-153296",
+    "CVE-2026-153297",
+    "CVE-2026-153298",
+    "CVE-2026-153299",
+    "CVE-2026-153300",
+    "CVE-2026-153301",
+    "CVE-2026-153302",
+    "CVE-2026-153303",
+    "CVE-2026-153304",
+    "CVE-2026-153305",
+    "CVE-2026-153306",
+    "CVE-2026-153307",
+    "CVE-2026-153308",
+    "CVE-2026-153309",
+    "CVE-2026-153310",
+    "CVE-2026-153311",
+    "CVE-2026-153312",
+    "CVE-2026-153313",
+    "CVE-2026-153314",
+    "CVE-2026-153315",
+    "CVE-2026-153316",
+    "CVE-2026-153317",
+    "CVE-2026-153318",
+    "CVE-2026-153319",
+    "CVE-2026-153320",
+    "CVE-2026-153321",
+    "CVE-2026-153322",
+    "CVE-2026-153323",
+    "CVE-2026-153324",
+    "CVE-2026-153325",
+    "CVE-2026-153326",
+    "CVE-2026-153327",
+    "CVE-2026-153328",
+    "CVE-2026-153329",
+    "CVE-2026-153330",
+    "CVE-2026-153331"
+   ],
+   "cve_count": 236,
+   "kev_cves": [],
+   "day0": "2026-12-15",
+   "added": "2026-12-16",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-153291",
+   "window": "normal cycle",
+   "due": "2027-01-14",
+   "recheck_by": "2027-01-14",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "google: chrome"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 0,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "microsoft-release-2026-12-15",
+   "name": "microsoft-release-2026-12-15",
+   "title": "Microsoft release, 2026-12-15",
+   "cves": [
+    "CVE-2026-145711",
+    "CVE-2026-145712",
+    "CVE-2026-145713"
+   ],
+   "cve_count": 3,
+   "kev_cves": [],
+   "day0": "2026-12-15",
+   "added": "2026-12-16",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-145713",
+   "window": "normal cycle",
+   "due": "2027-01-14",
+   "recheck_by": "2027-01-14",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "microsoft: windows"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 8.8,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "mozilla-release-2026-12-15",
+   "name": "mozilla-release-2026-12-15",
+   "title": "Mozilla release, 2026-12-15",
+   "cves": [
+    "CVE-2026-151049"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-15",
+   "added": "2026-12-16",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-151049",
+   "window": "normal cycle",
+   "due": "2027-01-14",
+   "recheck_by": "2027-01-14",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "mozilla: firefox"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 8.8,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "n-able-2026-12-15",
+   "name": "n-able-2026-12-15",
+   "title": "N-able (N-central)",
+   "cves": [
+    "CVE-2026-151699"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-15",
+   "added": "2026-12-16",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-151699",
+   "window": "72 hours",
+   "due": "2026-12-18",
+   "recheck_by": "2026-12-18",
+   "owner": "Steven",
+   "expires": null,
+   "status": "light duty",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "n-able"
+   ],
+   "edge": false,
+   "remote_access": true,
+   "max_cvss": 8.9,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rung": 0,
+     "status": "light duty",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "https://lists.apache.org/thread.html/ds5j824dswo71f7cqcwjy9ydrtd4hc02",
+   "name": "ds5j824dswo71f7cqcwjy9ydrtd4hc02",
+   "title": "Apache Software Foundation (Apache Tomcat)",
+   "cves": [
+    "CVE-2026-133868"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-15",
+   "added": "2026-12-16",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-133868",
+   "window": "normal cycle",
+   "due": "2027-01-14",
+   "recheck_by": "2027-01-14",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "apache software foundation: tomcat"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 0,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "https://lists.apache.org/thread.html/qgqsmm0hrdg9mlz15mw934r7db201py8",
+   "name": "qgqsmm0hrdg9mlz15mw934r7db201py8",
+   "title": "Apache Software Foundation (Apache Tomcat)",
+   "cves": [
+    "CVE-2026-140028"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-15",
+   "added": "2026-12-16",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-140028",
+   "window": "normal cycle",
+   "due": "2027-01-14",
+   "recheck_by": "2027-01-14",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "apache software foundation: tomcat"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 0,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1019/",
+   "name": "tv-2026-1019",
+   "title": "TeamViewer (Full Client, Host, QuickSupport)",
+   "cves": [
+    "CVE-2026-146956",
+    "CVE-2026-146958"
+   ],
+   "cve_count": 2,
+   "kev_cves": [],
+   "day0": "2026-12-15",
+   "added": "2026-12-16",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-146956",
+   "window": "72 hours",
+   "due": "2026-12-18",
+   "recheck_by": "2026-12-18",
+   "owner": "Steven",
+   "expires": null,
+   "status": "light duty",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "teamviewer"
+   ],
+   "edge": false,
+   "remote_access": true,
+   "max_cvss": 7.5,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rung": 0,
+     "status": "light duty",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "https://lists.apache.org/thread.html/gwthv2l8fj3k6d47nxyyqvpsscstxhch",
+   "name": "gwthv2l8fj3k6d47nxyyqvpsscstxhch",
+   "title": "Apache Software Foundation (Apache Tomcat)",
+   "cves": [
+    "CVE-2026-136989"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-15",
+   "added": "2026-12-16",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-136989",
+   "window": "normal cycle",
+   "due": "2027-01-14",
+   "recheck_by": "2027-01-14",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "apache software foundation: tomcat"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 0,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "https://lists.apache.org/thread.html/wdnj1fkyhhsocj5y1723xfskk0o39qyo",
+   "name": "wdnj1fkyhhsocj5y1723xfskk0o39qyo",
+   "title": "Apache Software Foundation (Apache Tomcat)",
+   "cves": [
+    "CVE-2026-136767"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-15",
+   "added": "2026-12-16",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-136767",
+   "window": "normal cycle",
+   "due": "2027-01-14",
+   "recheck_by": "2027-01-14",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "apache software foundation: tomcat"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 0,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "https://lists.apache.org/thread.html/hort7k4p3bmcg8c9tdrt946pcv9mt53c",
+   "name": "hort7k4p3bmcg8c9tdrt946pcv9mt53c",
+   "title": "Apache Software Foundation (Apache Tomcat)",
+   "cves": [
+    "CVE-2026-136450"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-15",
+   "added": "2026-12-16",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-136450",
+   "window": "normal cycle",
+   "due": "2027-01-14",
+   "recheck_by": "2027-01-14",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "apache software foundation: tomcat"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 7.5,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "https://lists.apache.org/thread.html/7tz0h068kck2brfmjf8zlhwcxnoyp16y",
+   "name": "7tz0h068kck2brfmjf8zlhwcxnoyp16y",
+   "title": "Apache Software Foundation (Apache Tomcat)",
+   "cves": [
+    "CVE-2026-137918"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-15",
+   "added": "2026-12-16",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-137918",
+   "window": "normal cycle",
+   "due": "2027-01-14",
+   "recheck_by": "2027-01-14",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "apache software foundation: tomcat"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 0,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "https://lists.apache.org/thread.html/9sxgll3gpmxs94dt11cznt8vl9n7wbt4",
+   "name": "9sxgll3gpmxs94dt11cznt8vl9n7wbt4",
+   "title": "Apache Software Foundation (Apache Tomcat)",
+   "cves": [
+    "CVE-2026-137599"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-15",
+   "added": "2026-12-16",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-137599",
+   "window": "normal cycle",
+   "due": "2027-01-14",
+   "recheck_by": "2027-01-14",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "apache software foundation: tomcat"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 0,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "https://lists.apache.org/thread.html/bjbjxfxwvkmxo5x6yctn3234x6bnkwpk",
+   "name": "bjbjxfxwvkmxo5x6yctn3234x6bnkwpk",
+   "title": "Apache Software Foundation (Apache Tomcat)",
+   "cves": [
+    "CVE-2026-137115"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-15",
+   "added": "2026-12-16",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-137115",
+   "window": "normal cycle",
+   "due": "2027-01-14",
+   "recheck_by": "2027-01-14",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "apache software foundation: tomcat"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 0,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "https://lists.apache.org/thread.html/y54j4rdgj7gknsz5jh8r9kkjc758vyqd",
+   "name": "y54j4rdgj7gknsz5jh8r9kkjc758vyqd",
+   "title": "Apache Software Foundation (Apache Tomcat)",
+   "cves": [
+    "CVE-2026-135281"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-15",
+   "added": "2026-12-16",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-135281",
+   "window": "normal cycle",
+   "due": "2027-01-14",
+   "recheck_by": "2027-01-14",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "apache software foundation: tomcat"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 0,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "https://lists.apache.org/thread.html/m3zfvg73h3s9sofy50mgzrm7kk0jtyld",
+   "name": "m3zfvg73h3s9sofy50mgzrm7kk0jtyld",
+   "title": "Apache Software Foundation (Apache Tomcat)",
+   "cves": [
+    "CVE-2026-135103"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-15",
+   "added": "2026-12-16",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-135103",
+   "window": "normal cycle",
+   "due": "2027-01-14",
+   "recheck_by": "2027-01-14",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "apache software foundation: tomcat"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 7.5,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "https://lists.apache.org/thread.html/towho7hhzlo7r3k758jt3cdvwm1h4r7p",
+   "name": "towho7hhzlo7r3k758jt3cdvwm1h4r7p",
+   "title": "Apache Software Foundation (Apache Tomcat)",
+   "cves": [
+    "CVE-2026-135902"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-15",
+   "added": "2026-12-16",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-135902",
+   "window": "normal cycle",
+   "due": "2027-01-14",
+   "recheck_by": "2027-01-14",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "apache software foundation: tomcat"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 0,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "https://lists.apache.org/thread.html/hlkg9dzkl2vj8tjlcm7c61bykpfk77r2",
+   "name": "hlkg9dzkl2vj8tjlcm7c61bykpfk77r2",
+   "title": "Apache Software Foundation (Apache Tomcat)",
+   "cves": [
+    "CVE-2026-135329"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-15",
+   "added": "2026-12-16",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-135329",
+   "window": "normal cycle",
+   "due": "2027-01-14",
+   "recheck_by": "2027-01-14",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "apache software foundation: tomcat"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 0,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "https://lists.apache.org/thread.html/fxp0qgv78d2ww3xj7l9ynjjycycx7s0y",
+   "name": "fxp0qgv78d2ww3xj7l9ynjjycycx7s0y",
+   "title": "Apache Software Foundation (Apache Tomcat)",
+   "cves": [
+    "CVE-2026-132614"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-15",
+   "added": "2026-12-16",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-132614",
+   "window": "normal cycle",
+   "due": "2027-01-14",
+   "recheck_by": "2027-01-14",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "apache software foundation: tomcat"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 0,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "https://lists.apache.org/thread.html/xbrmv3lpwjkc3tfyvr7b22zqztxnpfz6",
+   "name": "xbrmv3lpwjkc3tfyvr7b22zqztxnpfz6",
+   "title": "Apache Software Foundation (Apache Tomcat)",
+   "cves": [
+    "CVE-2026-118580"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-15",
+   "added": "2026-12-16",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-118580",
+   "window": "normal cycle",
+   "due": "2027-01-14",
+   "recheck_by": "2027-01-14",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "apache software foundation: tomcat"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 0,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "https://lists.apache.org/thread.html/w09fr7bl10hbmd08x0vw5xhvcn3y5khg",
+   "name": "w09fr7bl10hbmd08x0vw5xhvcn3y5khg",
+   "title": "Apache Software Foundation (Apache Tomcat)",
+   "cves": [
+    "CVE-2026-94232"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-15",
+   "added": "2026-12-16",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-94232",
+   "window": "normal cycle",
+   "due": "2027-01-14",
+   "recheck_by": "2027-01-14",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "apache software foundation: tomcat"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 0,
+   "history": [
+    {
+     "date": "2026-12-16",
      "rung": 0,
      "status": "watching",
      "note": "intake"
@@ -25678,7 +26595,98 @@
     }
    ],
    "closed_on": "2026-12-14"
+  },
+  {
+   "advisory": "https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-multiple-vulnerabilities-in-gs1200v3-series-switches-12-01-2026",
+   "name": "zyxel-security-advisory-for-multiple-vulnerabilities-in-gs1200v3-series-switches-12-01-2026",
+   "title": "Zyxel (GS1200-10v3 firmware, GS1200-5HPv3 firmware, GS1200-5v3 firmware and 3 more)",
+   "cves": [
+    "CVE-2026-109099",
+    "CVE-2026-109100",
+    "CVE-2026-109101",
+    "CVE-2026-109102",
+    "CVE-2026-109103",
+    "CVE-2026-109104"
+   ],
+   "cve_count": 6,
+   "kev_cves": [],
+   "day0": "2026-12-01",
+   "added": "2026-12-02",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-109104",
+   "window": "7 days",
+   "due": "2026-12-08",
+   "recheck_by": "2026-12-08",
+   "owner": "Steven",
+   "expires": null,
+   "status": "window passed",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "zyxel"
+   ],
+   "edge": true,
+   "remote_access": false,
+   "max_cvss": 8.8,
+   "history": [
+    {
+     "date": "2026-12-02",
+     "rung": 0,
+     "status": "light duty",
+     "note": "intake"
+    },
+    {
+     "date": "2026-12-16",
+     "rung": 0,
+     "status": "window passed",
+     "note": "7 days past due with no escalation"
+    }
+   ],
+   "closed_on": "2026-12-16"
+  },
+  {
+   "advisory": "mikrotik-2026-12-01",
+   "name": "mikrotik-2026-12-01",
+   "title": "Mikrotik (RouterOS)",
+   "cves": [
+    "CVE-2026-67280"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-01",
+   "added": "2026-12-02",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-67280",
+   "window": "7 days",
+   "due": "2026-12-08",
+   "recheck_by": "2026-12-08",
+   "owner": "Steven",
+   "expires": null,
+   "status": "window passed",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "mikrotik"
+   ],
+   "edge": true,
+   "remote_access": false,
+   "max_cvss": 6,
+   "history": [
+    {
+     "date": "2026-12-02",
+     "rung": 0,
+     "status": "light duty",
+     "note": "intake"
+    },
+    {
+     "date": "2026-12-16",
+     "rung": 0,
+     "status": "window passed",
+     "note": "7 days past due with no escalation"
+    }
+   ],
+   "closed_on": "2026-12-16"
   }
  ],
- "updated": "2026-12-15"
+ "updated": "2026-12-16"
 }
