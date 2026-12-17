@@ -832,46 +832,6 @@
    ]
   },
   {
-   "advisory": "microsoft-release-2026-11-16",
-   "name": "microsoft-release-2026-11-16",
-   "title": "Microsoft release, 2026-11-16",
-   "cves": [
-    "CVE-2026-124222",
-    "CVE-2026-124223",
-    "CVE-2026-126526"
-   ],
-   "cve_count": 3,
-   "kev_cves": [],
-   "day0": "2026-11-16",
-   "added": "2026-11-21",
-   "rung": 0,
-   "label": "Theoretical",
-   "driven_by": "CVE-2026-124223",
-   "window": "normal cycle",
-   "due": "2026-12-16",
-   "recheck_by": "2026-12-16",
-   "owner": "Steven",
-   "expires": null,
-   "status": "watching",
-   "tripwire": "a public PoC",
-   "smb_match": [
-    "microsoft: microsoft 365",
-    "microsoft: office",
-    "microsoft: sharepoint"
-   ],
-   "edge": false,
-   "remote_access": false,
-   "max_cvss": 8.8,
-   "history": [
-    {
-     "date": "2026-11-21",
-     "rung": 0,
-     "status": "watching",
-     "note": "intake"
-    }
-   ]
-  },
-  {
    "advisory": "apple-2026-11-20",
    "name": "apple-2026-11-20",
    "title": "Apple (Xcode, iOS and iPadOS, macOS and 3 more)",
@@ -1581,42 +1541,6 @@
    "edge": false,
    "remote_access": false,
    "max_cvss": 9.6,
-   "history": [
-    {
-     "date": "2026-11-21",
-     "rung": 0,
-     "status": "watching",
-     "note": "intake"
-    }
-   ]
-  },
-  {
-   "advisory": "7-zip-2026-11-16",
-   "name": "7-zip-2026-11-16",
-   "title": "7-Zip",
-   "cves": [
-    "CVE-2026-130067"
-   ],
-   "cve_count": 1,
-   "kev_cves": [],
-   "day0": "2026-11-16",
-   "added": "2026-11-21",
-   "rung": 0,
-   "label": "Theoretical",
-   "driven_by": "CVE-2026-130067",
-   "window": "normal cycle",
-   "due": "2026-12-16",
-   "recheck_by": "2026-12-16",
-   "owner": "Steven",
-   "expires": null,
-   "status": "watching",
-   "tripwire": "a public PoC",
-   "smb_match": [
-    "7-zip"
-   ],
-   "edge": false,
-   "remote_access": false,
-   "max_cvss": 8.5,
    "history": [
     {
      "date": "2026-11-21",
@@ -2686,70 +2610,6 @@
      "date": "2026-12-03",
      "rung": 0,
      "status": "watching",
-     "note": "intake"
-    }
-   ]
-  },
-  {
-   "advisory": "watchguard-2026-12-02",
-   "name": "watchguard-2026-12-02",
-   "title": "WatchGuard (Endpoint Security)",
-   "cves": [
-    "CVE-2026-137823",
-    "CVE-2026-138697",
-    "CVE-2026-138709",
-    "CVE-2026-138710",
-    "CVE-2026-138711",
-    "CVE-2026-138712",
-    "CVE-2026-138713",
-    "CVE-2026-138714",
-    "CVE-2026-138715",
-    "CVE-2026-138716",
-    "CVE-2026-138717",
-    "CVE-2026-138718",
-    "CVE-2026-138719",
-    "CVE-2026-138720",
-    "CVE-2026-138721",
-    "CVE-2026-138722",
-    "CVE-2026-138723",
-    "CVE-2026-138724",
-    "CVE-2026-138726",
-    "CVE-2026-138727",
-    "CVE-2026-142033",
-    "CVE-2026-142034",
-    "CVE-2026-142035",
-    "CVE-2026-142036",
-    "CVE-2026-142037",
-    "CVE-2026-142038",
-    "CVE-2026-142039",
-    "CVE-2026-142040",
-    "CVE-2026-142041"
-   ],
-   "cve_count": 29,
-   "kev_cves": [],
-   "day0": "2026-12-02",
-   "added": "2026-12-03",
-   "rung": 0,
-   "label": "Theoretical",
-   "driven_by": "CVE-2026-138710",
-   "window": "7 days",
-   "due": "2026-12-09",
-   "recheck_by": "2026-12-09",
-   "owner": "Steven",
-   "expires": null,
-   "status": "light duty",
-   "tripwire": "a public PoC",
-   "smb_match": [
-    "watchguard"
-   ],
-   "edge": true,
-   "remote_access": false,
-   "max_cvss": 9.5,
-   "history": [
-    {
-     "date": "2026-12-03",
-     "rung": 0,
-     "status": "light duty",
      "note": "intake"
     }
    ]
@@ -4477,7 +4337,8 @@
    ],
    "cve_count": 1324,
    "kev_cves": [
-    "CVE-2026-142748"
+    "CVE-2026-142748",
+    "CVE-2026-145705"
    ],
    "day0": "2026-12-08",
    "added": "2026-12-08",
@@ -4524,6 +4385,12 @@
      "rung": 5,
      "status": "needs action",
      "note": "escalated from rung 4"
+    },
+    {
+     "date": "2026-12-17",
+     "rung": 5,
+     "status": "needs action",
+     "note": "now on KEV: CVE-2026-145705"
     }
    ]
   },
@@ -7532,6 +7399,586 @@
      "date": "2026-12-16",
      "rung": 0,
      "status": "light duty",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0023",
+   "name": "SNWLID-2026-0023",
+   "title": "SonicWall (Email Security)",
+   "cves": [
+    "CVE-2026-149391",
+    "CVE-2026-149392",
+    "CVE-2026-149393"
+   ],
+   "cve_count": 3,
+   "kev_cves": [],
+   "day0": "2026-12-16",
+   "added": "2026-12-17",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-149391",
+   "window": "7 days",
+   "due": "2026-12-23",
+   "recheck_by": "2026-12-23",
+   "owner": "Steven",
+   "expires": null,
+   "status": "light duty",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "sonicwall"
+   ],
+   "edge": true,
+   "remote_access": false,
+   "max_cvss": 7.5,
+   "history": [
+    {
+     "date": "2026-12-17",
+     "rung": 0,
+     "status": "light duty",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "apple-2026-12-16",
+   "name": "apple-2026-12-16",
+   "title": "Apple (iPadOS, macOS)",
+   "cves": [
+    "CVE-2026-132405",
+    "CVE-2026-145394"
+   ],
+   "cve_count": 2,
+   "kev_cves": [],
+   "day0": "2026-12-16",
+   "added": "2026-12-17",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-145394",
+   "window": "normal cycle",
+   "due": "2027-01-15",
+   "recheck_by": "2027-01-15",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "apple: ipados",
+    "apple: macos"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 0,
+   "history": [
+    {
+     "date": "2026-12-17",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "https://github.com/php/php-src/security/advisories/GHSA-8mvj-9vcm-2r68",
+   "name": "GHSA-8mvj-9vcm-2r68",
+   "title": "PHP Group (PHP)",
+   "cves": [
+    "CVE-2026-150728"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-17",
+   "added": "2026-12-17",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-150728",
+   "window": "normal cycle",
+   "due": "2027-01-16",
+   "recheck_by": "2027-01-16",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "php group: php"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 6.3,
+   "history": [
+    {
+     "date": "2026-12-17",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "https://github.com/php/php-src/security/advisories/GHSA-2cjx-4p9f-p5vq",
+   "name": "GHSA-2cjx-4p9f-p5vq",
+   "title": "PHP Group (PHP)",
+   "cves": [
+    "CVE-2026-150739"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-17",
+   "added": "2026-12-17",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-150739",
+   "window": "normal cycle",
+   "due": "2027-01-16",
+   "recheck_by": "2027-01-16",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "php group: php"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 8.2,
+   "history": [
+    {
+     "date": "2026-12-17",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "https://github.com/php/php-src/security/advisories/GHSA-72xx-jh52-448m",
+   "name": "GHSA-72xx-jh52-448m",
+   "title": "PHP Group (PHP)",
+   "cves": [
+    "CVE-2026-150691"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-17",
+   "added": "2026-12-17",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-150691",
+   "window": "normal cycle",
+   "due": "2027-01-16",
+   "recheck_by": "2027-01-16",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "php group: php"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 9.2,
+   "history": [
+    {
+     "date": "2026-12-17",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "https://github.com/php/php-src/security/advisories/GHSA-q8fm-p8fx-h6r6",
+   "name": "GHSA-q8fm-p8fx-h6r6",
+   "title": "PHP Group (PHP)",
+   "cves": [
+    "CVE-2026-150387"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-17",
+   "added": "2026-12-17",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-150387",
+   "window": "normal cycle",
+   "due": "2027-01-16",
+   "recheck_by": "2027-01-16",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "php group: php"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 5.3,
+   "history": [
+    {
+     "date": "2026-12-17",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "https://github.com/php/php-src/security/advisories/GHSA-m3cg-vcm6-v2vc",
+   "name": "GHSA-m3cg-vcm6-v2vc",
+   "title": "PHP Group (PHP)",
+   "cves": [
+    "CVE-2026-150185"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-17",
+   "added": "2026-12-17",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-150185",
+   "window": "normal cycle",
+   "due": "2027-01-16",
+   "recheck_by": "2027-01-16",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "php group: php"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 8.7,
+   "history": [
+    {
+     "date": "2026-12-17",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "https://github.com/php/php-src/security/advisories/GHSA-846w-7xwm-8x7c",
+   "name": "GHSA-846w-7xwm-8x7c",
+   "title": "PHP Group (PHP)",
+   "cves": [
+    "CVE-2026-150690"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-17",
+   "added": "2026-12-17",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-150690",
+   "window": "normal cycle",
+   "due": "2027-01-16",
+   "recheck_by": "2027-01-16",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "php group: php"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 6.3,
+   "history": [
+    {
+     "date": "2026-12-17",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "https://github.com/php/php-src/security/advisories/GHSA-q3c8-9r63-7m6r",
+   "name": "GHSA-q3c8-9r63-7m6r",
+   "title": "PHP Group (PHP)",
+   "cves": [
+    "CVE-2026-150630"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-17",
+   "added": "2026-12-17",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-150630",
+   "window": "normal cycle",
+   "due": "2027-01-16",
+   "recheck_by": "2027-01-16",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "php group: php"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 9.2,
+   "history": [
+    {
+     "date": "2026-12-17",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+   "name": "GHSA-8w5p-3fr7-83xp",
+   "title": "PHP Group (PHP)",
+   "cves": [
+    "CVE-2026-128988"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-17",
+   "added": "2026-12-17",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-128988",
+   "window": "normal cycle",
+   "due": "2027-01-16",
+   "recheck_by": "2027-01-16",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "php group: php"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 9.2,
+   "history": [
+    {
+     "date": "2026-12-17",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "https://github.com/php/php-src/security/advisories/GHSA-jh9v-8282-q3w8",
+   "name": "GHSA-jh9v-8282-q3w8",
+   "title": "PHP Group (PHP)",
+   "cves": [
+    "CVE-2026-151112"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-17",
+   "added": "2026-12-17",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-151112",
+   "window": "normal cycle",
+   "due": "2027-01-16",
+   "recheck_by": "2027-01-16",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "php group: php"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 6.9,
+   "history": [
+    {
+     "date": "2026-12-17",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "https://github.com/php/php-src/security/advisories/GHSA-6mvj-rw88-vq2q",
+   "name": "GHSA-6mvj-rw88-vq2q",
+   "title": "PHP Group (PHP)",
+   "cves": [
+    "CVE-2026-151113"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-17",
+   "added": "2026-12-17",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-151113",
+   "window": "normal cycle",
+   "due": "2027-01-16",
+   "recheck_by": "2027-01-16",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "php group: php"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 9.2,
+   "history": [
+    {
+     "date": "2026-12-17",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "https://github.com/php/php-src/security/advisories/GHSA-m3cq-rxj5-32q9",
+   "name": "GHSA-m3cq-rxj5-32q9",
+   "title": "PHP Group (PHP)",
+   "cves": [
+    "CVE-2026-151055"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-17",
+   "added": "2026-12-17",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-151055",
+   "window": "normal cycle",
+   "due": "2027-01-16",
+   "recheck_by": "2027-01-16",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "php group: php"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 6.9,
+   "history": [
+    {
+     "date": "2026-12-17",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "https://github.com/php/php-src/security/advisories/GHSA-588p-2r25-9crr",
+   "name": "GHSA-588p-2r25-9crr",
+   "title": "PHP Group (PHP)",
+   "cves": [
+    "CVE-2026-151083"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-17",
+   "added": "2026-12-17",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-151083",
+   "window": "normal cycle",
+   "due": "2027-01-16",
+   "recheck_by": "2027-01-16",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "php group: php"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 6.9,
+   "history": [
+    {
+     "date": "2026-12-17",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "https://github.com/php/php-src/security/advisories/GHSA-2pc2-jj6q-5rph",
+   "name": "GHSA-2pc2-jj6q-5rph",
+   "title": "PHP Group (PHP)",
+   "cves": [
+    "CVE-2026-151070"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-17",
+   "added": "2026-12-17",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-151070",
+   "window": "normal cycle",
+   "due": "2027-01-16",
+   "recheck_by": "2027-01-16",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "php group: php"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 9.3,
+   "history": [
+    {
+     "date": "2026-12-17",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "https://github.com/php/php-src/security/advisories/GHSA-2j6r-mvv5-p6pf",
+   "name": "GHSA-2j6r-mvv5-p6pf",
+   "title": "PHP Group (PHP)",
+   "cves": [
+    "CVE-2026-151056"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-17",
+   "added": "2026-12-17",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-151056",
+   "window": "normal cycle",
+   "due": "2027-01-16",
+   "recheck_by": "2027-01-16",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "php group: php"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 6.9,
+   "history": [
+    {
+     "date": "2026-12-17",
+     "rung": 0,
+     "status": "watching",
      "note": "intake"
     }
    ]
@@ -26811,7 +27258,168 @@
     }
    ],
    "closed_on": "2026-12-16"
+  },
+  {
+   "advisory": "microsoft-release-2026-11-16",
+   "name": "microsoft-release-2026-11-16",
+   "title": "Microsoft release, 2026-11-16",
+   "cves": [
+    "CVE-2026-124222",
+    "CVE-2026-124223",
+    "CVE-2026-126526"
+   ],
+   "cve_count": 3,
+   "kev_cves": [],
+   "day0": "2026-11-16",
+   "added": "2026-11-21",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-124223",
+   "window": "normal cycle",
+   "due": "2026-12-16",
+   "recheck_by": "2026-12-16",
+   "owner": "Steven",
+   "expires": null,
+   "status": "held",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "microsoft: microsoft 365",
+    "microsoft: office",
+    "microsoft: sharepoint"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 8.8,
+   "history": [
+    {
+     "date": "2026-11-21",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    },
+    {
+     "date": "2026-12-17",
+     "rung": 0,
+     "status": "held",
+     "note": "quiet past its window; deferral held"
+    }
+   ],
+   "closed_on": "2026-12-17"
+  },
+  {
+   "advisory": "7-zip-2026-11-16",
+   "name": "7-zip-2026-11-16",
+   "title": "7-Zip",
+   "cves": [
+    "CVE-2026-130067"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-11-16",
+   "added": "2026-11-21",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-130067",
+   "window": "normal cycle",
+   "due": "2026-12-16",
+   "recheck_by": "2026-12-16",
+   "owner": "Steven",
+   "expires": null,
+   "status": "held",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "7-zip"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 8.5,
+   "history": [
+    {
+     "date": "2026-11-21",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    },
+    {
+     "date": "2026-12-17",
+     "rung": 0,
+     "status": "held",
+     "note": "quiet past its window; deferral held"
+    }
+   ],
+   "closed_on": "2026-12-17"
+  },
+  {
+   "advisory": "watchguard-2026-12-02",
+   "name": "watchguard-2026-12-02",
+   "title": "WatchGuard (Endpoint Security)",
+   "cves": [
+    "CVE-2026-137823",
+    "CVE-2026-138697",
+    "CVE-2026-138709",
+    "CVE-2026-138710",
+    "CVE-2026-138711",
+    "CVE-2026-138712",
+    "CVE-2026-138713",
+    "CVE-2026-138714",
+    "CVE-2026-138715",
+    "CVE-2026-138716",
+    "CVE-2026-138717",
+    "CVE-2026-138718",
+    "CVE-2026-138719",
+    "CVE-2026-138720",
+    "CVE-2026-138721",
+    "CVE-2026-138722",
+    "CVE-2026-138723",
+    "CVE-2026-138724",
+    "CVE-2026-138726",
+    "CVE-2026-138727",
+    "CVE-2026-142033",
+    "CVE-2026-142034",
+    "CVE-2026-142035",
+    "CVE-2026-142036",
+    "CVE-2026-142037",
+    "CVE-2026-142038",
+    "CVE-2026-142039",
+    "CVE-2026-142040",
+    "CVE-2026-142041"
+   ],
+   "cve_count": 29,
+   "kev_cves": [],
+   "day0": "2026-12-02",
+   "added": "2026-12-03",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-138710",
+   "window": "7 days",
+   "due": "2026-12-09",
+   "recheck_by": "2026-12-09",
+   "owner": "Steven",
+   "expires": null,
+   "status": "window passed",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "watchguard"
+   ],
+   "edge": true,
+   "remote_access": false,
+   "max_cvss": 9.5,
+   "history": [
+    {
+     "date": "2026-12-03",
+     "rung": 0,
+     "status": "light duty",
+     "note": "intake"
+    },
+    {
+     "date": "2026-12-17",
+     "rung": 0,
+     "status": "window passed",
+     "note": "7 days past due with no escalation"
+    }
+   ],
+   "closed_on": "2026-12-17"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-17"
 }
