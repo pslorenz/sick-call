@@ -2,42 +2,6 @@
  "version": 2,
  "items": [
   {
-   "advisory": "synology-2026-11-18",
-   "name": "synology-2026-11-18",
-   "title": "Synology (DiskStation Manager (DSM))",
-   "cves": [
-    "CVE-2025-15716"
-   ],
-   "cve_count": 1,
-   "kev_cves": [],
-   "day0": "2026-11-18",
-   "added": "2026-11-21",
-   "rung": 0,
-   "label": "Theoretical",
-   "driven_by": "CVE-2025-15716",
-   "window": "normal cycle",
-   "due": "2026-12-18",
-   "recheck_by": "2026-12-18",
-   "owner": "Steven",
-   "expires": null,
-   "status": "watching",
-   "tripwire": "a public PoC",
-   "smb_match": [
-    "synology"
-   ],
-   "edge": false,
-   "remote_access": false,
-   "max_cvss": 8.1,
-   "history": [
-    {
-     "date": "2026-11-21",
-     "rung": 0,
-     "status": "watching",
-     "note": "intake"
-    }
-   ]
-  },
-  {
    "advisory": "https://github.com/php/php-src/security/advisories/GHSA-68fq-fh7h-f8gr",
    "name": "GHSA-68fq-fh7h-f8gr",
    "title": "PHP Group (PHP)",
@@ -7222,6 +7186,78 @@
    "history": [
     {
      "date": "2026-12-18",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "connectwise-2026-12-19",
+   "name": "connectwise-2026-12-19",
+   "title": "ConnectWise (R1Soft Server Backup Manager; Continuity Backup)",
+   "cves": [
+    "CVE-2026-155756"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-19",
+   "added": "2026-12-19",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-155756",
+   "window": "normal cycle",
+   "due": "2027-01-18",
+   "recheck_by": "2027-01-18",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "connectwise"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 9.8,
+   "history": [
+    {
+     "date": "2026-12-19",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "connectwise-2026-12-18",
+   "name": "connectwise-2026-12-18",
+   "title": "ConnectWise (RMM\u2122)",
+   "cves": [
+    "CVE-2026-146652"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-18",
+   "added": "2026-12-19",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-146652",
+   "window": "normal cycle",
+   "due": "2027-01-17",
+   "recheck_by": "2027-01-17",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "connectwise"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 7,
+   "history": [
+    {
+     "date": "2026-12-19",
      "rung": 0,
      "status": "watching",
      "note": "intake"
@@ -27617,7 +27653,50 @@
     }
    ],
    "closed_on": "2026-12-18"
+  },
+  {
+   "advisory": "synology-2026-11-18",
+   "name": "synology-2026-11-18",
+   "title": "Synology (DiskStation Manager (DSM))",
+   "cves": [
+    "CVE-2025-15716"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-11-18",
+   "added": "2026-11-21",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2025-15716",
+   "window": "normal cycle",
+   "due": "2026-12-18",
+   "recheck_by": "2026-12-18",
+   "owner": "Steven",
+   "expires": null,
+   "status": "held",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "synology"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 8.1,
+   "history": [
+    {
+     "date": "2026-11-21",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    },
+    {
+     "date": "2026-12-19",
+     "rung": 0,
+     "status": "held",
+     "note": "quiet past its window; deferral held"
+    }
+   ],
+   "closed_on": "2026-12-19"
   }
  ],
- "updated": "2026-12-18"
+ "updated": "2026-12-19"
 }
