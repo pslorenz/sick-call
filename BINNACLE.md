@@ -1,6 +1,6 @@
 # The Binnacle List
 
-Updated 2026-12-19. What came through sick call, and what it means for the plan of the day.
+Updated 2026-12-20. What came through sick call, and what it means for the plan of the day.
 
 sick-call triages; it isn't incident response. Credible signs of compromise in your own environment go to your IR plan, not this list.
 
@@ -17,11 +17,10 @@ Being exploited, or working exploit code is public. Act inside the window.
 | Palo Alto Networks (Cloud NGFW, Idira PAM Self-Hosted, Idira Secrets Manager and 2 more): 12 CVEs | 4 Exploited | 24 hours | 2026-12-12 (overdue) | CVE-2026-0342 |
 | Cisco (Secure Firewall Adaptive Security Appliance (ASA) Software, Secure Firewall Threat Defense (FTD) Software): 5 CVEs | 4 Exploited | 24 hours | 2026-12-17 (overdue) | CVE-2026-131524 |
 
-## Light duty (12): patch by the due date (or your SLA, if sooner)
+## Light duty (11): patch by the due date (or your SLA, if sooner)
 
 Nothing public yet, but internet-facing edge or remote-access gear gets a short window anyway. Due dates here are sick-call's defaults. If your contract SLA is shorter, it wins.
 
-- N-able (N-central): 8 CVEs. 72 hours, due 2026-12-12 (overdue)
 - WatchGuard (Fireware OS, System Manager): 46 CVEs. 7 days, due 2026-12-15 (overdue)
 - Fortinet (FortiAnalyzer, FortiManager): 1 CVE. 7 days, due 2026-12-15 (overdue)
 - [Zyxel (NR2101 firmware): 2 CVEs](https://www.zyxel.com/service-provider/global/en/end-of-life). 7 days, due 2026-12-15 (overdue)
@@ -38,13 +37,13 @@ Nothing public yet, but internet-facing edge or remote-access gear gets a short 
 
 None.
 
-## On the list (97): watching
+## On the list (70): watching
 
 Deferred to the normal patch cycle and re-scored every day. Any one of them moves up the day a public PoC, working exploit code, or a KEV listing appears.
 
-Rechecks due in the next 7 days: 36.
+Rechecks due in the next 7 days: 8.
 
-## Sick call commandos (5): the last 90 days (89 days of history so far)
+## Sick call commandos (5): the last 90 days
 
 The vendors that keep turning up at sick call. Ranked by short-window bulletins (confined to quarters or light duty), then CVEs on CISA KEV, then total CVEs. SMB-relevant advisories only, counted by disclosure date. A bulletin that names several vendors counts once for each of them. Same rule for every vendor.
 
@@ -54,11 +53,11 @@ The vendors that keep turning up at sick call. Ranked by short-window bulletins 
 | Fortinet | 10 | 132 | 8 | 3 | 1 |
 | Zyxel | 8 | 15 | 8 | 0 | - |
 | TeamViewer | 7 | 23 | 7 | 0 | - |
-| N-able | 6 | 35 | 6 | 1 | 1 |
+| N-able | 7 | 37 | 6 | 1 | 1 |
 
 
-## Cleared (15): this week
+## Cleared (43): this week
 
-Deferral held: 9. Window passed: 6. Marked done: 0.
+Deferral held: 36. Window passed: 7. Marked done: 0.
 
 The full record, with every item's history, is in [watchlist.json](watchlist.json).
