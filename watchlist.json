@@ -2,55 +2,6 @@
  "version": 2,
  "items": [
   {
-   "advisory": "apple-2026-11-20",
-   "name": "apple-2026-11-20",
-   "title": "Apple (Xcode, iOS and iPadOS, macOS and 3 more)",
-   "cves": [
-    "CVE-2026-112465",
-    "CVE-2026-112603",
-    "CVE-2026-112662",
-    "CVE-2026-113953",
-    "CVE-2026-113954",
-    "CVE-2026-113955",
-    "CVE-2026-114021",
-    "CVE-2026-114022",
-    "CVE-2026-114023",
-    "CVE-2026-114024",
-    "CVE-2026-114025",
-    "CVE-2026-114026",
-    "CVE-2026-132475"
-   ],
-   "cve_count": 13,
-   "kev_cves": [],
-   "day0": "2026-11-20",
-   "added": "2026-11-21",
-   "rung": 0,
-   "label": "Theoretical",
-   "driven_by": "CVE-2026-132475",
-   "window": "normal cycle",
-   "due": "2026-12-20",
-   "recheck_by": "2026-12-20",
-   "owner": "Steven",
-   "expires": null,
-   "status": "watching",
-   "tripwire": "a public PoC",
-   "smb_match": [
-    "apple: ios",
-    "apple: macos"
-   ],
-   "edge": false,
-   "remote_access": false,
-   "max_cvss": 0,
-   "history": [
-    {
-     "date": "2026-11-21",
-     "rung": 0,
-     "status": "watching",
-     "note": "intake"
-    }
-   ]
-  },
-  {
    "advisory": "microsoft-release-2026-11-23",
    "name": "microsoft-release-2026-11-23",
    "title": "Microsoft release, 2026-11-23",
@@ -6246,6 +6197,47 @@
      "date": "2026-12-20",
      "rung": 0,
      "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "ubiquiti-2026-12-21",
+   "name": "ubiquiti-2026-12-21",
+   "title": "Ubiquiti Inc (UniFi Mobile Routers)",
+   "cves": [
+    "CVE-2026-156816",
+    "CVE-2026-156817",
+    "CVE-2026-156818",
+    "CVE-2026-156819",
+    "CVE-2026-156820",
+    "CVE-2026-156821"
+   ],
+   "cve_count": 6,
+   "kev_cves": [],
+   "day0": "2026-12-21",
+   "added": "2026-12-21",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-156816",
+   "window": "7 days",
+   "due": "2026-12-28",
+   "recheck_by": "2026-12-28",
+   "owner": "Steven",
+   "expires": null,
+   "status": "light duty",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "ubiquiti"
+   ],
+   "edge": true,
+   "remote_access": false,
+   "max_cvss": 7.2,
+   "history": [
+    {
+     "date": "2026-12-21",
+     "rung": 0,
+     "status": "light duty",
      "note": "intake"
     }
    ]
@@ -27936,7 +27928,63 @@
     }
    ],
    "closed_on": "2026-12-20"
+  },
+  {
+   "advisory": "apple-2026-11-20",
+   "name": "apple-2026-11-20",
+   "title": "Apple (Xcode, iOS and iPadOS, macOS and 3 more)",
+   "cves": [
+    "CVE-2026-112465",
+    "CVE-2026-112603",
+    "CVE-2026-112662",
+    "CVE-2026-113953",
+    "CVE-2026-113954",
+    "CVE-2026-113955",
+    "CVE-2026-114021",
+    "CVE-2026-114022",
+    "CVE-2026-114023",
+    "CVE-2026-114024",
+    "CVE-2026-114025",
+    "CVE-2026-114026",
+    "CVE-2026-132475"
+   ],
+   "cve_count": 13,
+   "kev_cves": [],
+   "day0": "2026-11-20",
+   "added": "2026-11-21",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-132475",
+   "window": "normal cycle",
+   "due": "2026-12-20",
+   "recheck_by": "2026-12-20",
+   "owner": "Steven",
+   "expires": null,
+   "status": "held",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "apple: ios",
+    "apple: macos"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 0,
+   "history": [
+    {
+     "date": "2026-11-21",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    },
+    {
+     "date": "2026-12-21",
+     "rung": 0,
+     "status": "held",
+     "note": "quiet past its window; deferral held"
+    }
+   ],
+   "closed_on": "2026-12-21"
   }
  ],
- "updated": "2026-12-20"
+ "updated": "2026-12-21"
 }

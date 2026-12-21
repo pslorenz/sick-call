@@ -1,6 +1,6 @@
 # The Binnacle List
 
-Updated 2026-12-20. What came through sick call, and what it means for the plan of the day.
+Updated 2026-12-21. What came through sick call, and what it means for the plan of the day.
 
 sick-call triages; it isn't incident response. Credible signs of compromise in your own environment go to your IR plan, not this list.
 
@@ -17,7 +17,7 @@ Being exploited, or working exploit code is public. Act inside the window.
 | Palo Alto Networks (Cloud NGFW, Idira PAM Self-Hosted, Idira Secrets Manager and 2 more): 12 CVEs | 4 Exploited | 24 hours | 2026-12-12 (overdue) | CVE-2026-0342 |
 | Cisco (Secure Firewall Adaptive Security Appliance (ASA) Software, Secure Firewall Threat Defense (FTD) Software): 5 CVEs | 4 Exploited | 24 hours | 2026-12-17 (overdue) | CVE-2026-131524 |
 
-## Light duty (11): patch by the due date (or your SLA, if sooner)
+## Light duty (12): patch by the due date (or your SLA, if sooner)
 
 Nothing public yet, but internet-facing edge or remote-access gear gets a short window anyway. Due dates here are sick-call's defaults. If your contract SLA is shorter, it wins.
 
@@ -32,16 +32,17 @@ Nothing public yet, but internet-facing edge or remote-access gear gets a short 
 - WatchGuard (Agent): 5 CVEs. 7 days, due 2026-12-23
 - [SonicWall (Email Security): 3 CVEs](https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0023). 7 days, due 2026-12-23
 - [SonicWall (SMA1000): 1 CVE](https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024). 7 days, due 2026-12-24
+- Ubiquiti Inc (UniFi Mobile Routers): 6 CVEs. 7 days, due 2026-12-28
 
 ## Escalated (0): in the last 7 days
 
 None.
 
-## On the list (70): watching
+## On the list (69): watching
 
 Deferred to the normal patch cycle and re-scored every day. Any one of them moves up the day a public PoC, working exploit code, or a KEV listing appears.
 
-Rechecks due in the next 7 days: 8.
+Rechecks due in the next 7 days: 7.
 
 ## Sick call commandos (5): the last 90 days
 
