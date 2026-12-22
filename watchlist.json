@@ -6241,6 +6241,85 @@
      "note": "intake"
     }
    ]
+  },
+  {
+   "advisory": "apple-2026-12-21",
+   "name": "apple-2026-12-21",
+   "title": "Apple (HomePod, HomeView Software, Safari and 6 more)",
+   "cves": [
+    "CVE-2026-114015",
+    "CVE-2026-145443",
+    "CVE-2026-145449",
+    "CVE-2026-145459"
+   ],
+   "cve_count": 4,
+   "kev_cves": [],
+   "day0": "2026-12-21",
+   "added": "2026-12-22",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-114015",
+   "window": "normal cycle",
+   "due": "2027-01-20",
+   "recheck_by": "2027-01-20",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "apple: ios",
+    "apple: ipados",
+    "apple: macos",
+    "apple: safari"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 8.1,
+   "history": [
+    {
+     "date": "2026-12-22",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1020/",
+   "name": "tv-2026-1020",
+   "title": "TeamViewer (Full Client, Full Client v13.2, Full Client v14.7 and 5 more)",
+   "cves": [
+    "CVE-2026-154958",
+    "CVE-2026-154959"
+   ],
+   "cve_count": 2,
+   "kev_cves": [],
+   "day0": "2026-12-22",
+   "added": "2026-12-22",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-154958",
+   "window": "72 hours",
+   "due": "2026-12-25",
+   "recheck_by": "2026-12-25",
+   "owner": "Steven",
+   "expires": null,
+   "status": "light duty",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "teamviewer"
+   ],
+   "edge": false,
+   "remote_access": true,
+   "max_cvss": 7.8,
+   "history": [
+    {
+     "date": "2026-12-22",
+     "rung": 0,
+     "status": "light duty",
+     "note": "intake"
+    }
+   ]
   }
  ],
  "closed": [
@@ -27986,5 +28065,5 @@
    "closed_on": "2026-12-21"
   }
  ],
- "updated": "2026-12-21"
+ "updated": "2026-12-22"
 }
