@@ -770,44 +770,6 @@
    ]
   },
   {
-   "advisory": "microsoft-release-2026-12-07",
-   "name": "microsoft-release-2026-12-07",
-   "title": "Microsoft release, 2026-12-07",
-   "cves": [
-    "CVE-2026-145693"
-   ],
-   "cve_count": 1,
-   "kev_cves": [
-    "CVE-2026-145693"
-   ],
-   "day0": "2026-12-07",
-   "added": "2026-12-07",
-   "rung": 4,
-   "label": "Exploited",
-   "driven_by": "CVE-2026-145693",
-   "window": "24 hours",
-   "due": "2026-12-08",
-   "recheck_by": "2026-12-08",
-   "owner": "Steven",
-   "expires": null,
-   "status": "needs action",
-   "tripwire": "a scanning feed showing mass targeting, or KEV ransomware use",
-   "smb_match": [
-    "microsoft: exchange"
-   ],
-   "edge": false,
-   "remote_access": false,
-   "max_cvss": 9.3,
-   "history": [
-    {
-     "date": "2026-12-07",
-     "rung": 4,
-     "status": "needs action",
-     "note": "intake"
-    }
-   ]
-  },
-  {
    "advisory": "CVE-2026-139949",
    "name": "CVE-2026-139949",
    "title": "7-Zip; p7zip; p7zip-project p7zip",
@@ -2377,87 +2339,6 @@
    ]
   },
   {
-   "advisory": "watchguard-2026-12-08",
-   "name": "watchguard-2026-12-08",
-   "title": "WatchGuard (Fireware OS, System Manager)",
-   "cves": [
-    "CVE-2026-103595",
-    "CVE-2026-103596",
-    "CVE-2026-103597",
-    "CVE-2026-103599",
-    "CVE-2026-103632",
-    "CVE-2026-103633",
-    "CVE-2026-129093",
-    "CVE-2026-129106",
-    "CVE-2026-129112",
-    "CVE-2026-129183",
-    "CVE-2026-129184",
-    "CVE-2026-129189",
-    "CVE-2026-129249",
-    "CVE-2026-131692",
-    "CVE-2026-133164",
-    "CVE-2026-133504",
-    "CVE-2026-133507",
-    "CVE-2026-133517",
-    "CVE-2026-133523",
-    "CVE-2026-133527",
-    "CVE-2026-142128",
-    "CVE-2026-142179",
-    "CVE-2026-142377",
-    "CVE-2026-142378",
-    "CVE-2026-142380",
-    "CVE-2026-142437",
-    "CVE-2026-142458",
-    "CVE-2026-142464",
-    "CVE-2026-142465",
-    "CVE-2026-142482",
-    "CVE-2026-142508",
-    "CVE-2026-142510",
-    "CVE-2026-142511",
-    "CVE-2026-142577",
-    "CVE-2026-142599",
-    "CVE-2026-142602",
-    "CVE-2026-142605",
-    "CVE-2026-142606",
-    "CVE-2026-142613",
-    "CVE-2026-142615",
-    "CVE-2026-142617",
-    "CVE-2026-142619",
-    "CVE-2026-142627",
-    "CVE-2026-15987",
-    "CVE-2026-88936",
-    "CVE-2026-93887"
-   ],
-   "cve_count": 46,
-   "kev_cves": [],
-   "day0": "2026-12-08",
-   "added": "2026-12-08",
-   "rung": 0,
-   "label": "Theoretical",
-   "driven_by": "CVE-2026-15987",
-   "window": "7 days",
-   "due": "2026-12-15",
-   "recheck_by": "2026-12-15",
-   "owner": "Steven",
-   "expires": null,
-   "status": "light duty",
-   "tripwire": "a public PoC",
-   "smb_match": [
-    "watchguard"
-   ],
-   "edge": true,
-   "remote_access": false,
-   "max_cvss": 9.9,
-   "history": [
-    {
-     "date": "2026-12-08",
-     "rung": 0,
-     "status": "light duty",
-     "note": "intake"
-    }
-   ]
-  },
-  {
    "advisory": "ivanti-2026-12-08",
    "name": "ivanti-2026-12-08",
    "title": "Ivanti (IT Service Management, IT Service Management (On-Prem), Virtual Traffic Manager)",
@@ -2494,42 +2375,6 @@
      "date": "2026-12-08",
      "rung": 0,
      "status": "watching",
-     "note": "intake"
-    }
-   ]
-  },
-  {
-   "advisory": "fortinet-2026-12-08",
-   "name": "fortinet-2026-12-08",
-   "title": "Fortinet (FortiAnalyzer, FortiManager)",
-   "cves": [
-    "CVE-2026-126260"
-   ],
-   "cve_count": 1,
-   "kev_cves": [],
-   "day0": "2026-12-08",
-   "added": "2026-12-08",
-   "rung": 0,
-   "label": "Theoretical",
-   "driven_by": "CVE-2026-126260",
-   "window": "7 days",
-   "due": "2026-12-15",
-   "recheck_by": "2026-12-15",
-   "owner": "Steven",
-   "expires": null,
-   "status": "light duty",
-   "tripwire": "a public PoC",
-   "smb_match": [
-    "fortinet"
-   ],
-   "edge": true,
-   "remote_access": false,
-   "max_cvss": 9,
-   "history": [
-    {
-     "date": "2026-12-08",
-     "rung": 0,
-     "status": "light duty",
      "note": "intake"
     }
    ]
@@ -2690,43 +2535,6 @@
      "date": "2026-12-08",
      "rung": 0,
      "status": "watching",
-     "note": "intake"
-    }
-   ]
-  },
-  {
-   "advisory": "https://www.zyxel.com/service-provider/global/en/end-of-life",
-   "name": "end-of-life",
-   "title": "Zyxel (NR2101 firmware)",
-   "cves": [
-    "CVE-2026-146444",
-    "CVE-2026-146445"
-   ],
-   "cve_count": 2,
-   "kev_cves": [],
-   "day0": "2026-12-08",
-   "added": "2026-12-08",
-   "rung": 0,
-   "label": "Theoretical",
-   "driven_by": "CVE-2026-146445",
-   "window": "7 days",
-   "due": "2026-12-15",
-   "recheck_by": "2026-12-15",
-   "owner": "Steven",
-   "expires": null,
-   "status": "light duty",
-   "tripwire": "a public PoC",
-   "smb_match": [
-    "zyxel"
-   ],
-   "edge": true,
-   "remote_access": false,
-   "max_cvss": 6.4,
-   "history": [
-    {
-     "date": "2026-12-08",
-     "rung": 0,
-     "status": "light duty",
      "note": "intake"
     }
    ]
@@ -6253,19 +6061,21 @@
     "CVE-2026-145459"
    ],
    "cve_count": 4,
-   "kev_cves": [],
+   "kev_cves": [
+    "CVE-2026-145459"
+   ],
    "day0": "2026-12-21",
    "added": "2026-12-22",
-   "rung": 0,
-   "label": "Theoretical",
-   "driven_by": "CVE-2026-114015",
-   "window": "normal cycle",
-   "due": "2027-01-20",
-   "recheck_by": "2027-01-20",
+   "rung": 4,
+   "label": "Exploited",
+   "driven_by": "CVE-2026-145459",
+   "window": "24 hours",
+   "due": "2026-12-24",
+   "recheck_by": "2026-12-24",
    "owner": "Steven",
    "expires": null,
-   "status": "watching",
-   "tripwire": "a public PoC",
+   "status": "needs action",
+   "tripwire": "a scanning feed showing mass targeting, or KEV ransomware use",
    "smb_match": [
     "apple: ios",
     "apple: ipados",
@@ -6281,6 +6091,12 @@
      "rung": 0,
      "status": "watching",
      "note": "intake"
+    },
+    {
+     "date": "2026-12-23",
+     "rung": 4,
+     "status": "needs action",
+     "note": "escalated from rung 0"
     }
    ]
   },
@@ -28063,7 +27879,227 @@
     }
    ],
    "closed_on": "2026-12-21"
+  },
+  {
+   "advisory": "microsoft-release-2026-12-07",
+   "name": "microsoft-release-2026-12-07",
+   "title": "Microsoft release, 2026-12-07",
+   "cves": [
+    "CVE-2026-145693"
+   ],
+   "cve_count": 1,
+   "kev_cves": [
+    "CVE-2026-145693"
+   ],
+   "day0": "2026-12-07",
+   "added": "2026-12-07",
+   "rung": 4,
+   "label": "Exploited",
+   "driven_by": "CVE-2026-145693",
+   "window": "24 hours",
+   "due": "2026-12-08",
+   "recheck_by": "2026-12-08",
+   "owner": "Steven",
+   "expires": null,
+   "status": "window passed",
+   "tripwire": "a scanning feed showing mass targeting, or KEV ransomware use",
+   "smb_match": [
+    "microsoft: exchange"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 9.3,
+   "history": [
+    {
+     "date": "2026-12-07",
+     "rung": 4,
+     "status": "needs action",
+     "note": "intake"
+    },
+    {
+     "date": "2026-12-23",
+     "rung": 4,
+     "status": "window passed",
+     "note": "14 days past due and never marked done"
+    }
+   ],
+   "closed_on": "2026-12-23"
+  },
+  {
+   "advisory": "watchguard-2026-12-08",
+   "name": "watchguard-2026-12-08",
+   "title": "WatchGuard (Fireware OS, System Manager)",
+   "cves": [
+    "CVE-2026-103595",
+    "CVE-2026-103596",
+    "CVE-2026-103597",
+    "CVE-2026-103599",
+    "CVE-2026-103632",
+    "CVE-2026-103633",
+    "CVE-2026-129093",
+    "CVE-2026-129106",
+    "CVE-2026-129112",
+    "CVE-2026-129183",
+    "CVE-2026-129184",
+    "CVE-2026-129189",
+    "CVE-2026-129249",
+    "CVE-2026-131692",
+    "CVE-2026-133164",
+    "CVE-2026-133504",
+    "CVE-2026-133507",
+    "CVE-2026-133517",
+    "CVE-2026-133523",
+    "CVE-2026-133527",
+    "CVE-2026-142128",
+    "CVE-2026-142179",
+    "CVE-2026-142377",
+    "CVE-2026-142378",
+    "CVE-2026-142380",
+    "CVE-2026-142437",
+    "CVE-2026-142458",
+    "CVE-2026-142464",
+    "CVE-2026-142465",
+    "CVE-2026-142482",
+    "CVE-2026-142508",
+    "CVE-2026-142510",
+    "CVE-2026-142511",
+    "CVE-2026-142577",
+    "CVE-2026-142599",
+    "CVE-2026-142602",
+    "CVE-2026-142605",
+    "CVE-2026-142606",
+    "CVE-2026-142613",
+    "CVE-2026-142615",
+    "CVE-2026-142617",
+    "CVE-2026-142619",
+    "CVE-2026-142627",
+    "CVE-2026-15987",
+    "CVE-2026-88936",
+    "CVE-2026-93887"
+   ],
+   "cve_count": 46,
+   "kev_cves": [],
+   "day0": "2026-12-08",
+   "added": "2026-12-08",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-15987",
+   "window": "7 days",
+   "due": "2026-12-15",
+   "recheck_by": "2026-12-15",
+   "owner": "Steven",
+   "expires": null,
+   "status": "window passed",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "watchguard"
+   ],
+   "edge": true,
+   "remote_access": false,
+   "max_cvss": 9.9,
+   "history": [
+    {
+     "date": "2026-12-08",
+     "rung": 0,
+     "status": "light duty",
+     "note": "intake"
+    },
+    {
+     "date": "2026-12-23",
+     "rung": 0,
+     "status": "window passed",
+     "note": "7 days past due with no escalation"
+    }
+   ],
+   "closed_on": "2026-12-23"
+  },
+  {
+   "advisory": "fortinet-2026-12-08",
+   "name": "fortinet-2026-12-08",
+   "title": "Fortinet (FortiAnalyzer, FortiManager)",
+   "cves": [
+    "CVE-2026-126260"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-08",
+   "added": "2026-12-08",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-126260",
+   "window": "7 days",
+   "due": "2026-12-15",
+   "recheck_by": "2026-12-15",
+   "owner": "Steven",
+   "expires": null,
+   "status": "window passed",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "fortinet"
+   ],
+   "edge": true,
+   "remote_access": false,
+   "max_cvss": 9,
+   "history": [
+    {
+     "date": "2026-12-08",
+     "rung": 0,
+     "status": "light duty",
+     "note": "intake"
+    },
+    {
+     "date": "2026-12-23",
+     "rung": 0,
+     "status": "window passed",
+     "note": "7 days past due with no escalation"
+    }
+   ],
+   "closed_on": "2026-12-23"
+  },
+  {
+   "advisory": "https://www.zyxel.com/service-provider/global/en/end-of-life",
+   "name": "end-of-life",
+   "title": "Zyxel (NR2101 firmware)",
+   "cves": [
+    "CVE-2026-146444",
+    "CVE-2026-146445"
+   ],
+   "cve_count": 2,
+   "kev_cves": [],
+   "day0": "2026-12-08",
+   "added": "2026-12-08",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-146445",
+   "window": "7 days",
+   "due": "2026-12-15",
+   "recheck_by": "2026-12-15",
+   "owner": "Steven",
+   "expires": null,
+   "status": "window passed",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "zyxel"
+   ],
+   "edge": true,
+   "remote_access": false,
+   "max_cvss": 6.4,
+   "history": [
+    {
+     "date": "2026-12-08",
+     "rung": 0,
+     "status": "light duty",
+     "note": "intake"
+    },
+    {
+     "date": "2026-12-23",
+     "rung": 0,
+     "status": "window passed",
+     "note": "7 days past due with no escalation"
+    }
+   ],
+   "closed_on": "2026-12-23"
   }
  ],
- "updated": "2026-12-22"
+ "updated": "2026-12-23"
 }
