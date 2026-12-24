@@ -2,133 +2,6 @@
  "version": 2,
  "items": [
   {
-   "advisory": "microsoft-release-2026-11-23",
-   "name": "microsoft-release-2026-11-23",
-   "title": "Microsoft release, 2026-11-23",
-   "cves": [
-    "CVE-2026-109480",
-    "CVE-2026-109490",
-    "CVE-2026-113824",
-    "CVE-2026-118285",
-    "CVE-2026-118286",
-    "CVE-2026-120777",
-    "CVE-2026-120787",
-    "CVE-2026-50691",
-    "CVE-2026-62841",
-    "CVE-2026-65817",
-    "CVE-2026-69437",
-    "CVE-2026-69899",
-    "CVE-2026-70193",
-    "CVE-2026-70305",
-    "CVE-2026-81962"
-   ],
-   "cve_count": 15,
-   "kev_cves": [],
-   "day0": "2026-11-23",
-   "added": "2026-11-23",
-   "rung": 0,
-   "label": "Theoretical",
-   "driven_by": "CVE-2026-50691",
-   "window": "normal cycle",
-   "due": "2026-12-23",
-   "recheck_by": "2026-12-23",
-   "owner": "Steven",
-   "expires": null,
-   "status": "watching",
-   "tripwire": "a public PoC",
-   "smb_match": [
-    "microsoft: entra",
-    "microsoft: microsoft 365",
-    "microsoft: office",
-    "microsoft: sharepoint"
-   ],
-   "edge": false,
-   "remote_access": false,
-   "max_cvss": 10,
-   "history": [
-    {
-     "date": "2026-11-23",
-     "rung": 0,
-     "status": "watching",
-     "note": "intake"
-    }
-   ]
-  },
-  {
-   "advisory": "spring-2026-11-23",
-   "name": "spring-2026-11-23",
-   "title": "Spring (AI, Data Elasticsearch)",
-   "cves": [
-    "CVE-2026-123886",
-    "CVE-2026-59340",
-    "CVE-2026-59442"
-   ],
-   "cve_count": 3,
-   "kev_cves": [],
-   "day0": "2026-11-23",
-   "added": "2026-11-23",
-   "rung": 0,
-   "label": "Theoretical",
-   "driven_by": "CVE-2026-123886",
-   "window": "normal cycle",
-   "due": "2026-12-23",
-   "recheck_by": "2026-12-23",
-   "owner": "Steven",
-   "expires": null,
-   "status": "watching",
-   "tripwire": "a public PoC",
-   "smb_match": [
-    "spring"
-   ],
-   "edge": false,
-   "remote_access": false,
-   "max_cvss": 8.8,
-   "history": [
-    {
-     "date": "2026-11-23",
-     "rung": 0,
-     "status": "watching",
-     "note": "intake"
-    }
-   ]
-  },
-  {
-   "advisory": "synology-2026-11-23",
-   "name": "synology-2026-11-23",
-   "title": "Synology (DiskStation Manager (DSM))",
-   "cves": [
-    "CVE-2026-120382"
-   ],
-   "cve_count": 1,
-   "kev_cves": [],
-   "day0": "2026-11-23",
-   "added": "2026-11-23",
-   "rung": 0,
-   "label": "Theoretical",
-   "driven_by": "CVE-2026-120382",
-   "window": "normal cycle",
-   "due": "2026-12-23",
-   "recheck_by": "2026-12-23",
-   "owner": "Steven",
-   "expires": null,
-   "status": "watching",
-   "tripwire": "a public PoC",
-   "smb_match": [
-    "synology"
-   ],
-   "edge": false,
-   "remote_access": false,
-   "max_cvss": 9.8,
-   "history": [
-    {
-     "date": "2026-11-23",
-     "rung": 0,
-     "status": "watching",
-     "note": "intake"
-    }
-   ]
-  },
-  {
    "advisory": "spring-2026-11-24",
    "name": "spring-2026-11-24",
    "title": "Spring (AI)",
@@ -345,42 +218,6 @@
    "smb_match": [
     "mozilla: firefox",
     "mozilla: thunderbird"
-   ],
-   "edge": false,
-   "remote_access": false,
-   "max_cvss": 9.6,
-   "history": [
-    {
-     "date": "2026-11-24",
-     "rung": 0,
-     "status": "watching",
-     "note": "intake"
-    }
-   ]
-  },
-  {
-   "advisory": "chrome-release-2026-11-23",
-   "name": "chrome-release-2026-11-23",
-   "title": "Google release, 2026-11-23",
-   "cves": [
-    "CVE-2026-134401"
-   ],
-   "cve_count": 1,
-   "kev_cves": [],
-   "day0": "2026-11-23",
-   "added": "2026-11-24",
-   "rung": 0,
-   "label": "Theoretical",
-   "driven_by": "CVE-2026-134401",
-   "window": "normal cycle",
-   "due": "2026-12-23",
-   "recheck_by": "2026-12-23",
-   "owner": "Steven",
-   "expires": null,
-   "status": "watching",
-   "tripwire": "a public PoC",
-   "smb_match": [
-    "google: chrome"
    ],
    "edge": false,
    "remote_access": false,
@@ -2354,16 +2191,16 @@
    "kev_cves": [],
    "day0": "2026-12-08",
    "added": "2026-12-08",
-   "rung": 0,
-   "label": "Theoretical",
-   "driven_by": "CVE-2026-126126",
-   "window": "normal cycle",
-   "due": "2027-01-07",
-   "recheck_by": "2027-01-07",
+   "rung": 3,
+   "label": "Weaponized",
+   "driven_by": "CVE-2026-141275",
+   "window": "72 hours",
+   "due": "2026-12-27",
+   "recheck_by": "2026-12-27",
    "owner": "Steven",
    "expires": null,
-   "status": "watching",
-   "tripwire": "a public PoC",
+   "status": "needs action",
+   "tripwire": "confirmed in-the-wild use (KEV, SSVC active, vendor)",
    "smb_match": [
     "ivanti"
    ],
@@ -2376,6 +2213,12 @@
      "rung": 0,
      "status": "watching",
      "note": "intake"
+    },
+    {
+     "date": "2026-12-24",
+     "rung": 3,
+     "status": "needs action",
+     "note": "escalated from rung 0"
     }
    ]
   },
@@ -6133,6 +5976,43 @@
      "date": "2026-12-22",
      "rung": 0,
      "status": "light duty",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "n-able-2026-12-23",
+   "name": "n-able-2026-12-23",
+   "title": "N-able (MailAssure)",
+   "cves": [
+    "CVE-2026-157200",
+    "CVE-2026-157201"
+   ],
+   "cve_count": 2,
+   "kev_cves": [],
+   "day0": "2026-12-23",
+   "added": "2026-12-24",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-157200",
+   "window": "normal cycle",
+   "due": "2027-01-22",
+   "recheck_by": "2027-01-22",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "n-able"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 8.7,
+   "history": [
+    {
+     "date": "2026-12-24",
+     "rung": 0,
+     "status": "watching",
      "note": "intake"
     }
    ]
@@ -28099,7 +27979,198 @@
     }
    ],
    "closed_on": "2026-12-23"
+  },
+  {
+   "advisory": "microsoft-release-2026-11-23",
+   "name": "microsoft-release-2026-11-23",
+   "title": "Microsoft release, 2026-11-23",
+   "cves": [
+    "CVE-2026-109480",
+    "CVE-2026-109490",
+    "CVE-2026-113824",
+    "CVE-2026-118285",
+    "CVE-2026-118286",
+    "CVE-2026-120777",
+    "CVE-2026-120787",
+    "CVE-2026-50691",
+    "CVE-2026-62841",
+    "CVE-2026-65817",
+    "CVE-2026-69437",
+    "CVE-2026-69899",
+    "CVE-2026-70193",
+    "CVE-2026-70305",
+    "CVE-2026-81962"
+   ],
+   "cve_count": 15,
+   "kev_cves": [],
+   "day0": "2026-11-23",
+   "added": "2026-11-23",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-50691",
+   "window": "normal cycle",
+   "due": "2026-12-23",
+   "recheck_by": "2026-12-23",
+   "owner": "Steven",
+   "expires": null,
+   "status": "held",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "microsoft: entra",
+    "microsoft: microsoft 365",
+    "microsoft: office",
+    "microsoft: sharepoint"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 10,
+   "history": [
+    {
+     "date": "2026-11-23",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    },
+    {
+     "date": "2026-12-24",
+     "rung": 0,
+     "status": "held",
+     "note": "quiet past its window; deferral held"
+    }
+   ],
+   "closed_on": "2026-12-24"
+  },
+  {
+   "advisory": "spring-2026-11-23",
+   "name": "spring-2026-11-23",
+   "title": "Spring (AI, Data Elasticsearch)",
+   "cves": [
+    "CVE-2026-123886",
+    "CVE-2026-59340",
+    "CVE-2026-59442"
+   ],
+   "cve_count": 3,
+   "kev_cves": [],
+   "day0": "2026-11-23",
+   "added": "2026-11-23",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-123886",
+   "window": "normal cycle",
+   "due": "2026-12-23",
+   "recheck_by": "2026-12-23",
+   "owner": "Steven",
+   "expires": null,
+   "status": "held",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "spring"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 8.8,
+   "history": [
+    {
+     "date": "2026-11-23",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    },
+    {
+     "date": "2026-12-24",
+     "rung": 0,
+     "status": "held",
+     "note": "quiet past its window; deferral held"
+    }
+   ],
+   "closed_on": "2026-12-24"
+  },
+  {
+   "advisory": "synology-2026-11-23",
+   "name": "synology-2026-11-23",
+   "title": "Synology (DiskStation Manager (DSM))",
+   "cves": [
+    "CVE-2026-120382"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-11-23",
+   "added": "2026-11-23",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-120382",
+   "window": "normal cycle",
+   "due": "2026-12-23",
+   "recheck_by": "2026-12-23",
+   "owner": "Steven",
+   "expires": null,
+   "status": "held",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "synology"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 9.8,
+   "history": [
+    {
+     "date": "2026-11-23",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    },
+    {
+     "date": "2026-12-24",
+     "rung": 0,
+     "status": "held",
+     "note": "quiet past its window; deferral held"
+    }
+   ],
+   "closed_on": "2026-12-24"
+  },
+  {
+   "advisory": "chrome-release-2026-11-23",
+   "name": "chrome-release-2026-11-23",
+   "title": "Google release, 2026-11-23",
+   "cves": [
+    "CVE-2026-134401"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-11-23",
+   "added": "2026-11-24",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-134401",
+   "window": "normal cycle",
+   "due": "2026-12-23",
+   "recheck_by": "2026-12-23",
+   "owner": "Steven",
+   "expires": null,
+   "status": "held",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "google: chrome"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 9.6,
+   "history": [
+    {
+     "date": "2026-11-24",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    },
+    {
+     "date": "2026-12-24",
+     "rung": 0,
+     "status": "held",
+     "note": "quiet past its window; deferral held"
+    }
+   ],
+   "closed_on": "2026-12-24"
   }
  ],
- "updated": "2026-12-23"
+ "updated": "2026-12-24"
 }
