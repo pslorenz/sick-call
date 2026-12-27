@@ -1,17 +1,15 @@
 # The Binnacle List
 
-Updated 2026-12-26. What came through sick call, and what it means for the plan of the day.
+Updated 2026-12-27. What came through sick call, and what it means for the plan of the day.
 
 sick-call triages; it isn't incident response. Credible signs of compromise in your own environment go to your IR plan, not this list.
 
-## Confined to quarters (5): needs action
+## Confined to quarters (3): needs action
 
 Being exploited, or working exploit code is public. Act inside the window.
 
 | What | Rung | Window | Due | Exploited |
 | --- | --- | --- | --- | --- |
-| Fortinet (FortiAnalyzer, FortiAnalyzer Cloud, FortiAuthenticator and 9 more): 17 CVEs | 4 Exploited | 24 hours | 2026-12-12 (overdue) | CVE-2026-142383, CVE-2026-147577 |
-| Palo Alto Networks (Cloud NGFW, Idira PAM Self-Hosted, Idira Secrets Manager and 2 more): 12 CVEs | 4 Exploited | 24 hours | 2026-12-12 (overdue) | CVE-2026-0342 |
 | Cisco (Secure Firewall Adaptive Security Appliance (ASA) Software, Secure Firewall Threat Defense (FTD) Software): 5 CVEs | 4 Exploited | 24 hours | 2026-12-17 (overdue) | CVE-2026-131524 |
 | Apple (HomePod, HomeView Software, Safari and 6 more): 4 CVEs | 4 Exploited | 24 hours | 2026-12-24 (overdue) | CVE-2026-145459 |
 | Ivanti (IT Service Management, IT Service Management (On-Prem), Virtual Traffic Manager): 6 CVEs | 3 Weaponized | 72 hours | 2026-12-27 | - |
@@ -51,8 +49,8 @@ The vendors that keep turning up at sick call. Ranked by short-window bulletins 
 | N-able | 8 | 39 | 6 | 1 | 1 |
 
 
-## Cleared (48): this week
+## Cleared (49): this week
 
-Deferral held: 37. Window passed: 11. Marked done: 0.
+Deferral held: 36. Window passed: 13. Marked done: 0.
 
 The full record, with every item's history, is in [watchlist.json](watchlist.json).

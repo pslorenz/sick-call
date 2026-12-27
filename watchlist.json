@@ -929,73 +929,6 @@
    ]
   },
   {
-   "advisory": "fortinet-2026-12-09",
-   "name": "fortinet-2026-12-09",
-   "title": "Fortinet (FortiAnalyzer, FortiAnalyzer Cloud, FortiAuthenticator and 9 more)",
-   "cves": [
-    "CVE-2026-142383",
-    "CVE-2026-142385",
-    "CVE-2026-142386",
-    "CVE-2026-142387",
-    "CVE-2026-142388",
-    "CVE-2026-142389",
-    "CVE-2026-142390",
-    "CVE-2026-142391",
-    "CVE-2026-142392",
-    "CVE-2026-144390",
-    "CVE-2026-147577",
-    "CVE-2026-149133",
-    "CVE-2026-149134",
-    "CVE-2026-149135",
-    "CVE-2026-149136",
-    "CVE-2026-149137",
-    "CVE-2026-149138"
-   ],
-   "cve_count": 17,
-   "kev_cves": [
-    "CVE-2026-142383",
-    "CVE-2026-147577"
-   ],
-   "day0": "2026-12-09",
-   "added": "2026-12-10",
-   "rung": 4,
-   "label": "Exploited",
-   "driven_by": "CVE-2026-147577",
-   "window": "24 hours",
-   "due": "2026-12-12",
-   "recheck_by": "2026-12-12",
-   "owner": "Steven",
-   "expires": null,
-   "status": "needs action",
-   "tripwire": "a scanning feed showing mass targeting, or KEV ransomware use",
-   "smb_match": [
-    "fortinet"
-   ],
-   "edge": true,
-   "remote_access": false,
-   "max_cvss": 9.8,
-   "history": [
-    {
-     "date": "2026-12-10",
-     "rung": 0,
-     "status": "light duty",
-     "note": "intake"
-    },
-    {
-     "date": "2026-12-11",
-     "rung": 4,
-     "status": "needs action",
-     "note": "escalated from rung 0"
-    },
-    {
-     "date": "2026-12-16",
-     "rung": 4,
-     "status": "needs action",
-     "note": "now on KEV: CVE-2026-142383"
-    }
-   ]
-  },
-  {
    "advisory": "chrome-release-2026-12-09",
    "name": "chrome-release-2026-12-09",
    "title": "Google release, 2026-12-09",
@@ -1600,61 +1533,6 @@
      "rung": 0,
      "status": "watching",
      "note": "intake"
-    }
-   ]
-  },
-  {
-   "advisory": "palo-alto-networks-2026-12-09",
-   "name": "palo-alto-networks-2026-12-09",
-   "title": "Palo Alto Networks (Cloud NGFW, Idira PAM Self-Hosted, Idira Secrets Manager and 2 more)",
-   "cves": [
-    "CVE-2026-0332",
-    "CVE-2026-0333",
-    "CVE-2026-0334",
-    "CVE-2026-0335",
-    "CVE-2026-0336",
-    "CVE-2026-0337",
-    "CVE-2026-0338",
-    "CVE-2026-0339",
-    "CVE-2026-0340",
-    "CVE-2026-0341",
-    "CVE-2026-0342",
-    "CVE-2026-0343"
-   ],
-   "cve_count": 12,
-   "kev_cves": [
-    "CVE-2026-0342"
-   ],
-   "day0": "2026-12-09",
-   "added": "2026-12-10",
-   "rung": 4,
-   "label": "Exploited",
-   "driven_by": "CVE-2026-0342",
-   "window": "24 hours",
-   "due": "2026-12-12",
-   "recheck_by": "2026-12-12",
-   "owner": "Steven",
-   "expires": null,
-   "status": "needs action",
-   "tripwire": "a scanning feed showing mass targeting, or KEV ransomware use",
-   "smb_match": [
-    "palo alto networks: pan-os"
-   ],
-   "edge": true,
-   "remote_access": false,
-   "max_cvss": 8.3,
-   "history": [
-    {
-     "date": "2026-12-10",
-     "rung": 0,
-     "status": "light duty",
-     "note": "intake"
-    },
-    {
-     "date": "2026-12-11",
-     "rung": 4,
-     "status": "needs action",
-     "note": "escalated from rung 0"
     }
    ]
   },
@@ -28233,7 +28111,143 @@
     }
    ],
    "closed_on": "2026-12-26"
+  },
+  {
+   "advisory": "fortinet-2026-12-09",
+   "name": "fortinet-2026-12-09",
+   "title": "Fortinet (FortiAnalyzer, FortiAnalyzer Cloud, FortiAuthenticator and 9 more)",
+   "cves": [
+    "CVE-2026-142383",
+    "CVE-2026-142385",
+    "CVE-2026-142386",
+    "CVE-2026-142387",
+    "CVE-2026-142388",
+    "CVE-2026-142389",
+    "CVE-2026-142390",
+    "CVE-2026-142391",
+    "CVE-2026-142392",
+    "CVE-2026-144390",
+    "CVE-2026-147577",
+    "CVE-2026-149133",
+    "CVE-2026-149134",
+    "CVE-2026-149135",
+    "CVE-2026-149136",
+    "CVE-2026-149137",
+    "CVE-2026-149138"
+   ],
+   "cve_count": 17,
+   "kev_cves": [
+    "CVE-2026-142383",
+    "CVE-2026-147577"
+   ],
+   "day0": "2026-12-09",
+   "added": "2026-12-10",
+   "rung": 4,
+   "label": "Exploited",
+   "driven_by": "CVE-2026-147577",
+   "window": "24 hours",
+   "due": "2026-12-12",
+   "recheck_by": "2026-12-12",
+   "owner": "Steven",
+   "expires": null,
+   "status": "window passed",
+   "tripwire": "a scanning feed showing mass targeting, or KEV ransomware use",
+   "smb_match": [
+    "fortinet"
+   ],
+   "edge": true,
+   "remote_access": false,
+   "max_cvss": 9.8,
+   "history": [
+    {
+     "date": "2026-12-10",
+     "rung": 0,
+     "status": "light duty",
+     "note": "intake"
+    },
+    {
+     "date": "2026-12-11",
+     "rung": 4,
+     "status": "needs action",
+     "note": "escalated from rung 0"
+    },
+    {
+     "date": "2026-12-16",
+     "rung": 4,
+     "status": "needs action",
+     "note": "now on KEV: CVE-2026-142383"
+    },
+    {
+     "date": "2026-12-27",
+     "rung": 4,
+     "status": "window passed",
+     "note": "14 days past due and never marked done"
+    }
+   ],
+   "closed_on": "2026-12-27"
+  },
+  {
+   "advisory": "palo-alto-networks-2026-12-09",
+   "name": "palo-alto-networks-2026-12-09",
+   "title": "Palo Alto Networks (Cloud NGFW, Idira PAM Self-Hosted, Idira Secrets Manager and 2 more)",
+   "cves": [
+    "CVE-2026-0332",
+    "CVE-2026-0333",
+    "CVE-2026-0334",
+    "CVE-2026-0335",
+    "CVE-2026-0336",
+    "CVE-2026-0337",
+    "CVE-2026-0338",
+    "CVE-2026-0339",
+    "CVE-2026-0340",
+    "CVE-2026-0341",
+    "CVE-2026-0342",
+    "CVE-2026-0343"
+   ],
+   "cve_count": 12,
+   "kev_cves": [
+    "CVE-2026-0342"
+   ],
+   "day0": "2026-12-09",
+   "added": "2026-12-10",
+   "rung": 4,
+   "label": "Exploited",
+   "driven_by": "CVE-2026-0342",
+   "window": "24 hours",
+   "due": "2026-12-12",
+   "recheck_by": "2026-12-12",
+   "owner": "Steven",
+   "expires": null,
+   "status": "window passed",
+   "tripwire": "a scanning feed showing mass targeting, or KEV ransomware use",
+   "smb_match": [
+    "palo alto networks: pan-os"
+   ],
+   "edge": true,
+   "remote_access": false,
+   "max_cvss": 8.3,
+   "history": [
+    {
+     "date": "2026-12-10",
+     "rung": 0,
+     "status": "light duty",
+     "note": "intake"
+    },
+    {
+     "date": "2026-12-11",
+     "rung": 4,
+     "status": "needs action",
+     "note": "escalated from rung 0"
+    },
+    {
+     "date": "2026-12-27",
+     "rung": 4,
+     "status": "window passed",
+     "note": "14 days past due and never marked done"
+    }
+   ],
+   "closed_on": "2026-12-27"
   }
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }
