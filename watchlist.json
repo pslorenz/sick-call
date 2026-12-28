@@ -3640,19 +3640,21 @@
     "CVE-2026-152654"
    ],
    "cve_count": 1,
-   "kev_cves": [],
+   "kev_cves": [
+    "CVE-2026-152654"
+   ],
    "day0": "2026-12-17",
    "added": "2026-12-18",
-   "rung": 0,
-   "label": "Theoretical",
+   "rung": 4,
+   "label": "Exploited",
    "driven_by": "CVE-2026-152654",
-   "window": "7 days",
-   "due": "2026-12-24",
-   "recheck_by": "2026-12-24",
+   "window": "24 hours",
+   "due": "2026-12-29",
+   "recheck_by": "2026-12-29",
    "owner": "Steven",
    "expires": null,
-   "status": "light duty",
-   "tripwire": "a public PoC",
+   "status": "needs action",
+   "tripwire": "a scanning feed showing mass targeting, or KEV ransomware use",
    "smb_match": [
     "sonicwall"
    ],
@@ -3665,6 +3667,12 @@
      "rung": 0,
      "status": "light duty",
      "note": "intake"
+    },
+    {
+     "date": "2026-12-28",
+     "rung": 4,
+     "status": "needs action",
+     "note": "escalated from rung 0"
     }
    ]
   },
@@ -4070,6 +4078,85 @@
    "history": [
     {
      "date": "2026-12-24",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "openbsd-2026-12-28",
+   "name": "openbsd-2026-12-28",
+   "title": "OpenBSD (OpenSSH)",
+   "cves": [
+    "CVE-2026-161179",
+    "CVE-2026-161184",
+    "CVE-2026-161186",
+    "CVE-2026-161187",
+    "CVE-2026-161191",
+    "CVE-2026-161192",
+    "CVE-2026-161193",
+    "CVE-2026-161195",
+    "CVE-2026-161197",
+    "CVE-2026-161199",
+    "CVE-2026-161200",
+    "CVE-2026-161202",
+    "CVE-2026-161204",
+    "CVE-2026-161206",
+    "CVE-2026-161208",
+    "CVE-2026-161209",
+    "CVE-2026-161210",
+    "CVE-2026-161212",
+    "CVE-2026-161213",
+    "CVE-2026-161214",
+    "CVE-2026-161215",
+    "CVE-2026-161217",
+    "CVE-2026-161218",
+    "CVE-2026-161229",
+    "CVE-2026-161230",
+    "CVE-2026-161231",
+    "CVE-2026-161234",
+    "CVE-2026-161235",
+    "CVE-2026-161236",
+    "CVE-2026-161238",
+    "CVE-2026-161239",
+    "CVE-2026-161240",
+    "CVE-2026-161241",
+    "CVE-2026-161242",
+    "CVE-2026-161243",
+    "CVE-2026-161244",
+    "CVE-2026-161245",
+    "CVE-2026-161246",
+    "CVE-2026-161247",
+    "CVE-2026-161248",
+    "CVE-2026-161249",
+    "CVE-2026-161250",
+    "CVE-2026-161251",
+    "CVE-2026-161252"
+   ],
+   "cve_count": 44,
+   "kev_cves": [],
+   "day0": "2026-12-28",
+   "added": "2026-12-28",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-161197",
+   "window": "normal cycle",
+   "due": "2027-01-27",
+   "recheck_by": "2027-01-27",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "openbsd: openssh"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 8.2,
+   "history": [
+    {
+     "date": "2026-12-28",
      "rung": 0,
      "status": "watching",
      "note": "intake"
@@ -28249,5 +28336,5 @@
    "closed_on": "2026-12-27"
   }
  ],
- "updated": "2026-12-27"
+ "updated": "2026-12-28"
 }
