@@ -1,6 +1,6 @@
 # The Binnacle List
 
-Updated 2026-12-28. What came through sick call, and what it means for the plan of the day.
+Updated 2026-12-29. What came through sick call, and what it means for the plan of the day.
 
 sick-call triages; it isn't incident response. Credible signs of compromise in your own environment go to your IR plan, not this list.
 
@@ -23,7 +23,7 @@ Nothing public yet, but internet-facing edge or remote-access gear gets a short 
 - WatchGuard (Agent): 5 CVEs. 7 days, due 2026-12-23 (overdue)
 - [SonicWall (Email Security): 3 CVEs](https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0023). 7 days, due 2026-12-23 (overdue)
 - [TeamViewer (Full Client, Full Client v13.2, Full Client v14.7 and 5 more): 2 CVEs](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1020/). 72 hours, due 2026-12-25 (overdue)
-- Ubiquiti Inc (UniFi Mobile Routers): 6 CVEs. 7 days, due 2026-12-28
+- Ubiquiti Inc (UniFi Mobile Routers): 6 CVEs. 7 days, due 2026-12-28 (overdue)
 
 ## Escalated (3): in the last 7 days
 
@@ -31,7 +31,7 @@ Nothing public yet, but internet-facing edge or remote-access gear gets a short 
 - [SonicWall (SMA1000): 1 CVE](https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024): now rung 4 (Exploited), 24 hours, due 2026-12-29
 - Apple (HomePod, HomeView Software, Safari and 6 more): 4 CVEs: now rung 4 (Exploited), 24 hours, due 2026-12-24
 
-## On the list (63): watching
+## On the list (64): watching
 
 Deferred to the normal patch cycle and re-scored every day. Any one of them moves up the day a public PoC, working exploit code, or a KEV listing appears.
 
@@ -43,15 +43,15 @@ The vendors that keep turning up at sick call. Ranked by short-window bulletins 
 
 | Vendor | Bulletins | CVEs | Short-window | CVEs on KEV | Median days to KEV |
 | --- | --- | --- | --- | --- | --- |
-| WatchGuard | 11 | 136 | 11 | 0 | - |
+| WatchGuard | 10 | 122 | 10 | 0 | - |
 | Fortinet | 9 | 131 | 8 | 3 | 1 |
-| TeamViewer | 8 | 25 | 8 | 0 | - |
 | Zyxel | 8 | 15 | 8 | 0 | - |
+| TeamViewer | 7 | 20 | 7 | 0 | - |
 | SonicWall | 6 | 19 | 6 | 2 | 5.5 |
 
 
-## Cleared (20): this week
+## Cleared (19): this week
 
-Deferral held: 8. Window passed: 12. Marked done: 0.
+Deferral held: 7. Window passed: 12. Marked done: 0.
 
 The full record, with every item's history, is in [watchlist.json](watchlist.json).
