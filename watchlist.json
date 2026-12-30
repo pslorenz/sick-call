@@ -1609,42 +1609,6 @@
    ]
   },
   {
-   "advisory": "https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-buffer-overflow-vulnerability-in-the-zdp-attribute-processing-function-in-gs1900-series-switches-12-15-2026",
-   "name": "zyxel-security-advisory-for-buffer-overflow-vulnerability-in-the-zdp-attribute-processing-function-in-gs1900-series-switches-12-15-2026",
-   "title": "Zyxel (GS1900-10HP firmware, GS1900-16 firmware, GS1900-24 firmware and 7 more)",
-   "cves": [
-    "CVE-2026-124634"
-   ],
-   "cve_count": 1,
-   "kev_cves": [],
-   "day0": "2026-12-15",
-   "added": "2026-12-15",
-   "rung": 0,
-   "label": "Theoretical",
-   "driven_by": "CVE-2026-124634",
-   "window": "7 days",
-   "due": "2026-12-22",
-   "recheck_by": "2026-12-22",
-   "owner": "Steven",
-   "expires": null,
-   "status": "light duty",
-   "tripwire": "a public PoC",
-   "smb_match": [
-    "zyxel"
-   ],
-   "edge": true,
-   "remote_access": false,
-   "max_cvss": 8.8,
-   "history": [
-    {
-     "date": "2026-12-15",
-     "rung": 0,
-     "status": "light duty",
-     "note": "intake"
-    }
-   ]
-  },
-  {
    "advisory": "apple-2026-12-14",
    "name": "apple-2026-12-14",
    "title": "Apple (HomeView Software, Safari, iOS and iPadOS and 4 more)",
@@ -4211,6 +4175,51 @@
      "date": "2026-12-29",
      "rung": 0,
      "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "ubiquiti-2026-12-30",
+   "name": "ubiquiti-2026-12-30",
+   "title": "Ubiquiti Inc (Cloud Gateways, Cloud Keys, Dream Machines and 10 more)",
+   "cves": [
+    "CVE-2026-162355",
+    "CVE-2026-162356",
+    "CVE-2026-162357",
+    "CVE-2026-162358",
+    "CVE-2026-162359",
+    "CVE-2026-162360",
+    "CVE-2026-162361",
+    "CVE-2026-162362",
+    "CVE-2026-162363",
+    "CVE-2026-162364"
+   ],
+   "cve_count": 10,
+   "kev_cves": [],
+   "day0": "2026-12-30",
+   "added": "2026-12-30",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-162361",
+   "window": "7 days",
+   "due": "2027-01-06",
+   "recheck_by": "2027-01-06",
+   "owner": "Steven",
+   "expires": null,
+   "status": "light duty",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "ubiquiti"
+   ],
+   "edge": true,
+   "remote_access": false,
+   "max_cvss": 9.6,
+   "history": [
+    {
+     "date": "2026-12-30",
+     "rung": 0,
+     "status": "light duty",
      "note": "intake"
     }
    ]
@@ -28386,7 +28395,50 @@
     }
    ],
    "closed_on": "2026-12-27"
+  },
+  {
+   "advisory": "https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-buffer-overflow-vulnerability-in-the-zdp-attribute-processing-function-in-gs1900-series-switches-12-15-2026",
+   "name": "zyxel-security-advisory-for-buffer-overflow-vulnerability-in-the-zdp-attribute-processing-function-in-gs1900-series-switches-12-15-2026",
+   "title": "Zyxel (GS1900-10HP firmware, GS1900-16 firmware, GS1900-24 firmware and 7 more)",
+   "cves": [
+    "CVE-2026-124634"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-15",
+   "added": "2026-12-15",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-124634",
+   "window": "7 days",
+   "due": "2026-12-22",
+   "recheck_by": "2026-12-22",
+   "owner": "Steven",
+   "expires": null,
+   "status": "window passed",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "zyxel"
+   ],
+   "edge": true,
+   "remote_access": false,
+   "max_cvss": 8.8,
+   "history": [
+    {
+     "date": "2026-12-15",
+     "rung": 0,
+     "status": "light duty",
+     "note": "intake"
+    },
+    {
+     "date": "2026-12-30",
+     "rung": 0,
+     "status": "window passed",
+     "note": "7 days past due with no escalation"
+    }
+   ],
+   "closed_on": "2026-12-30"
   }
  ],
- "updated": "2026-12-29"
+ "updated": "2026-12-30"
 }
