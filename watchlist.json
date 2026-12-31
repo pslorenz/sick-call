@@ -2,42 +2,6 @@
  "version": 2,
  "items": [
   {
-   "advisory": "spring-2026-11-30",
-   "name": "spring-2026-11-30",
-   "title": "Spring (Web Services)",
-   "cves": [
-    "CVE-2026-59349"
-   ],
-   "cve_count": 1,
-   "kev_cves": [],
-   "day0": "2026-11-30",
-   "added": "2026-11-30",
-   "rung": 0,
-   "label": "Theoretical",
-   "driven_by": "CVE-2026-59349",
-   "window": "normal cycle",
-   "due": "2026-12-30",
-   "recheck_by": "2026-12-30",
-   "owner": "Steven",
-   "expires": null,
-   "status": "watching",
-   "tripwire": "a public PoC",
-   "smb_match": [
-    "spring"
-   ],
-   "edge": false,
-   "remote_access": false,
-   "max_cvss": 5.3,
-   "history": [
-    {
-     "date": "2026-11-30",
-     "rung": 0,
-     "status": "watching",
-     "note": "intake"
-    }
-   ]
-  },
-  {
    "advisory": "https://github.com/php-censor/php-censor/security/advisories/GHSA-xm7w-c2w4-fg9q",
    "name": "GHSA-xm7w-c2w4-fg9q",
    "title": "php-censor (PHP Censor)",
@@ -2972,84 +2936,6 @@
      "date": "2026-12-16",
      "rung": 4,
      "status": "needs action",
-     "note": "intake"
-    }
-   ]
-  },
-  {
-   "advisory": "watchguard-2026-12-16",
-   "name": "watchguard-2026-12-16",
-   "title": "WatchGuard (Agent)",
-   "cves": [
-    "CVE-2026-139946",
-    "CVE-2026-139959",
-    "CVE-2026-139960",
-    "CVE-2026-139961",
-    "CVE-2026-139962"
-   ],
-   "cve_count": 5,
-   "kev_cves": [],
-   "day0": "2026-12-16",
-   "added": "2026-12-16",
-   "rung": 0,
-   "label": "Theoretical",
-   "driven_by": "CVE-2026-139962",
-   "window": "7 days",
-   "due": "2026-12-23",
-   "recheck_by": "2026-12-23",
-   "owner": "Steven",
-   "expires": null,
-   "status": "light duty",
-   "tripwire": "a public PoC",
-   "smb_match": [
-    "watchguard"
-   ],
-   "edge": true,
-   "remote_access": false,
-   "max_cvss": 8.5,
-   "history": [
-    {
-     "date": "2026-12-16",
-     "rung": 0,
-     "status": "light duty",
-     "note": "intake"
-    }
-   ]
-  },
-  {
-   "advisory": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0023",
-   "name": "SNWLID-2026-0023",
-   "title": "SonicWall (Email Security)",
-   "cves": [
-    "CVE-2026-149391",
-    "CVE-2026-149392",
-    "CVE-2026-149393"
-   ],
-   "cve_count": 3,
-   "kev_cves": [],
-   "day0": "2026-12-16",
-   "added": "2026-12-17",
-   "rung": 0,
-   "label": "Theoretical",
-   "driven_by": "CVE-2026-149391",
-   "window": "7 days",
-   "due": "2026-12-23",
-   "recheck_by": "2026-12-23",
-   "owner": "Steven",
-   "expires": null,
-   "status": "light duty",
-   "tripwire": "a public PoC",
-   "smb_match": [
-    "sonicwall"
-   ],
-   "edge": true,
-   "remote_access": false,
-   "max_cvss": 7.5,
-   "history": [
-    {
-     "date": "2026-12-17",
-     "rung": 0,
-     "status": "light duty",
      "note": "intake"
     }
    ]
@@ -28438,7 +28324,142 @@
     }
    ],
    "closed_on": "2026-12-30"
+  },
+  {
+   "advisory": "spring-2026-11-30",
+   "name": "spring-2026-11-30",
+   "title": "Spring (Web Services)",
+   "cves": [
+    "CVE-2026-59349"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-11-30",
+   "added": "2026-11-30",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-59349",
+   "window": "normal cycle",
+   "due": "2026-12-30",
+   "recheck_by": "2026-12-30",
+   "owner": "Steven",
+   "expires": null,
+   "status": "held",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "spring"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 5.3,
+   "history": [
+    {
+     "date": "2026-11-30",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    },
+    {
+     "date": "2026-12-31",
+     "rung": 0,
+     "status": "held",
+     "note": "quiet past its window; deferral held"
+    }
+   ],
+   "closed_on": "2026-12-31"
+  },
+  {
+   "advisory": "watchguard-2026-12-16",
+   "name": "watchguard-2026-12-16",
+   "title": "WatchGuard (Agent)",
+   "cves": [
+    "CVE-2026-139946",
+    "CVE-2026-139959",
+    "CVE-2026-139960",
+    "CVE-2026-139961",
+    "CVE-2026-139962"
+   ],
+   "cve_count": 5,
+   "kev_cves": [],
+   "day0": "2026-12-16",
+   "added": "2026-12-16",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-139962",
+   "window": "7 days",
+   "due": "2026-12-23",
+   "recheck_by": "2026-12-23",
+   "owner": "Steven",
+   "expires": null,
+   "status": "window passed",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "watchguard"
+   ],
+   "edge": true,
+   "remote_access": false,
+   "max_cvss": 8.5,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rung": 0,
+     "status": "light duty",
+     "note": "intake"
+    },
+    {
+     "date": "2026-12-31",
+     "rung": 0,
+     "status": "window passed",
+     "note": "7 days past due with no escalation"
+    }
+   ],
+   "closed_on": "2026-12-31"
+  },
+  {
+   "advisory": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0023",
+   "name": "SNWLID-2026-0023",
+   "title": "SonicWall (Email Security)",
+   "cves": [
+    "CVE-2026-149391",
+    "CVE-2026-149392",
+    "CVE-2026-149393"
+   ],
+   "cve_count": 3,
+   "kev_cves": [],
+   "day0": "2026-12-16",
+   "added": "2026-12-17",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-149391",
+   "window": "7 days",
+   "due": "2026-12-23",
+   "recheck_by": "2026-12-23",
+   "owner": "Steven",
+   "expires": null,
+   "status": "window passed",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "sonicwall"
+   ],
+   "edge": true,
+   "remote_access": false,
+   "max_cvss": 7.5,
+   "history": [
+    {
+     "date": "2026-12-17",
+     "rung": 0,
+     "status": "light duty",
+     "note": "intake"
+    },
+    {
+     "date": "2026-12-31",
+     "rung": 0,
+     "status": "window passed",
+     "note": "7 days past due with no escalation"
+    }
+   ],
+   "closed_on": "2026-12-31"
   }
  ],
- "updated": "2026-12-30"
+ "updated": "2026-12-31"
 }
