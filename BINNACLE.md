@@ -1,16 +1,15 @@
 # The Binnacle List
 
-Updated 2026-12-31. What came through sick call, and what it means for the plan of the day.
+Updated 2027-01-01. What came through sick call, and what it means for the plan of the day.
 
 sick-call triages; it isn't incident response. Credible signs of compromise in your own environment go to your IR plan, not this list.
 
-## Confined to quarters (4): needs action
+## Confined to quarters (3): needs action
 
 Being exploited, or working exploit code is public. Act inside the window.
 
 | What | Rung | Window | Due | Exploited |
 | --- | --- | --- | --- | --- |
-| Cisco (Secure Firewall Adaptive Security Appliance (ASA) Software, Secure Firewall Threat Defense (FTD) Software): 5 CVEs | 4 Exploited | 24 hours | 2026-12-17 (overdue) | CVE-2026-131524 |
 | Apple (HomePod, HomeView Software, Safari and 6 more): 4 CVEs | 4 Exploited | 24 hours | 2026-12-24 (overdue) | CVE-2026-145459 |
 | Ivanti (IT Service Management, IT Service Management (On-Prem), Virtual Traffic Manager): 6 CVEs | 3 Weaponized | 72 hours | 2026-12-27 (overdue) | - |
 | [SonicWall (SMA1000): 1 CVE](https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024) | 4 Exploited | 24 hours | 2026-12-29 (overdue) | CVE-2026-152654 |
@@ -23,16 +22,15 @@ Nothing public yet, but internet-facing edge or remote-access gear gets a short 
 - Ubiquiti Inc (UniFi Mobile Routers): 6 CVEs. 7 days, due 2026-12-28 (overdue)
 - Ubiquiti Inc (Cloud Gateways, Cloud Keys, Dream Machines and 10 more): 10 CVEs. 7 days, due 2027-01-06
 
-## Escalated (2): in the last 7 days
+## Escalated (1): in the last 7 days
 
-- Ivanti (IT Service Management, IT Service Management (On-Prem), Virtual Traffic Manager): 6 CVEs: now rung 3 (Weaponized), 72 hours, due 2026-12-27
 - [SonicWall (SMA1000): 1 CVE](https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024): now rung 4 (Exploited), 24 hours, due 2026-12-29
 
 ## On the list (63): watching
 
 Deferred to the normal patch cycle and re-scored every day. Any one of them moves up the day a public PoC, working exploit code, or a KEV listing appears.
 
-Rechecks due in the next 7 days: 14.
+Rechecks due in the next 7 days: 15.
 
 ## Sick call commandos (5): the last 90 days
 
@@ -47,8 +45,8 @@ The vendors that keep turning up at sick call. Ranked by short-window bulletins 
 | SonicWall | 6 | 19 | 6 | 2 | 5.5 |
 
 
-## Cleared (19): this week
+## Cleared (17): this week
 
-Deferral held: 8. Window passed: 11. Marked done: 0.
+Deferral held: 5. Window passed: 12. Marked done: 0.
 
 The full record, with every item's history, is in [watchlist.json](watchlist.json).

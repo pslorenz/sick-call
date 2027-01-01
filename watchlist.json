@@ -2,42 +2,6 @@
  "version": 2,
  "items": [
   {
-   "advisory": "https://github.com/php-censor/php-censor/security/advisories/GHSA-xm7w-c2w4-fg9q",
-   "name": "GHSA-xm7w-c2w4-fg9q",
-   "title": "php-censor (PHP Censor)",
-   "cves": [
-    "CVE-2026-141336"
-   ],
-   "cve_count": 1,
-   "kev_cves": [],
-   "day0": "2026-12-01",
-   "added": "2026-12-02",
-   "rung": 1,
-   "label": "Proof of concept",
-   "driven_by": "CVE-2026-141336",
-   "window": "30 days",
-   "due": "2026-12-31",
-   "recheck_by": "2026-12-31",
-   "owner": "Steven",
-   "expires": null,
-   "status": "watching",
-   "tripwire": "a demo of real impact",
-   "smb_match": [
-    "php: php"
-   ],
-   "edge": false,
-   "remote_access": false,
-   "max_cvss": 6.1,
-   "history": [
-    {
-     "date": "2026-12-02",
-     "rung": 1,
-     "status": "watching",
-     "note": "intake"
-    }
-   ]
-  },
-  {
    "advisory": "spring-2026-12-02",
    "name": "spring-2026-12-02",
    "title": "Spring (AI, AMQP, Boot and 17 more)",
@@ -2899,48 +2863,6 @@
    ]
   },
   {
-   "advisory": "cisco-2026-12-16",
-   "name": "cisco-2026-12-16",
-   "title": "Cisco (Secure Firewall Adaptive Security Appliance (ASA) Software, Secure Firewall Threat Defense (FTD) Software)",
-   "cves": [
-    "CVE-2026-131524",
-    "CVE-2026-131525",
-    "CVE-2026-131526",
-    "CVE-2026-131527",
-    "CVE-2026-131529"
-   ],
-   "cve_count": 5,
-   "kev_cves": [
-    "CVE-2026-131524"
-   ],
-   "day0": "2026-12-16",
-   "added": "2026-12-16",
-   "rung": 4,
-   "label": "Exploited",
-   "driven_by": "CVE-2026-131524",
-   "window": "24 hours",
-   "due": "2026-12-17",
-   "recheck_by": "2026-12-17",
-   "owner": "Steven",
-   "expires": null,
-   "status": "needs action",
-   "tripwire": "a scanning feed showing mass targeting, or KEV ransomware use",
-   "smb_match": [
-    "cisco: asa"
-   ],
-   "edge": true,
-   "remote_access": false,
-   "max_cvss": 10,
-   "history": [
-    {
-     "date": "2026-12-16",
-     "rung": 4,
-     "status": "needs action",
-     "note": "intake"
-    }
-   ]
-  },
-  {
    "advisory": "apple-2026-12-16",
    "name": "apple-2026-12-16",
    "title": "Apple (iPadOS, macOS)",
@@ -4106,6 +4028,42 @@
      "date": "2026-12-30",
      "rung": 0,
      "status": "light duty",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "7-zip-2027-01-01",
+   "name": "7-zip-2027-01-01",
+   "title": "7-Zip",
+   "cves": [
+    "CVE-2026-163903"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2027-01-01",
+   "added": "2027-01-01",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-163903",
+   "window": "normal cycle",
+   "due": "2027-01-31",
+   "recheck_by": "2027-01-31",
+   "owner": "Steven",
+   "expires": null,
+   "status": "watching",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "7-zip"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 4.8,
+   "history": [
+    {
+     "date": "2027-01-01",
+     "rung": 0,
+     "status": "watching",
      "note": "intake"
     }
    ]
@@ -28459,7 +28417,99 @@
     }
    ],
    "closed_on": "2026-12-31"
+  },
+  {
+   "advisory": "https://github.com/php-censor/php-censor/security/advisories/GHSA-xm7w-c2w4-fg9q",
+   "name": "GHSA-xm7w-c2w4-fg9q",
+   "title": "php-censor (PHP Censor)",
+   "cves": [
+    "CVE-2026-141336"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2026-12-01",
+   "added": "2026-12-02",
+   "rung": 1,
+   "label": "Proof of concept",
+   "driven_by": "CVE-2026-141336",
+   "window": "30 days",
+   "due": "2026-12-31",
+   "recheck_by": "2026-12-31",
+   "owner": "Steven",
+   "expires": null,
+   "status": "held",
+   "tripwire": "a demo of real impact",
+   "smb_match": [
+    "php: php"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 6.1,
+   "history": [
+    {
+     "date": "2026-12-02",
+     "rung": 1,
+     "status": "watching",
+     "note": "intake"
+    },
+    {
+     "date": "2027-01-01",
+     "rung": 1,
+     "status": "held",
+     "note": "quiet past its window; deferral held"
+    }
+   ],
+   "closed_on": "2027-01-01"
+  },
+  {
+   "advisory": "cisco-2026-12-16",
+   "name": "cisco-2026-12-16",
+   "title": "Cisco (Secure Firewall Adaptive Security Appliance (ASA) Software, Secure Firewall Threat Defense (FTD) Software)",
+   "cves": [
+    "CVE-2026-131524",
+    "CVE-2026-131525",
+    "CVE-2026-131526",
+    "CVE-2026-131527",
+    "CVE-2026-131529"
+   ],
+   "cve_count": 5,
+   "kev_cves": [
+    "CVE-2026-131524"
+   ],
+   "day0": "2026-12-16",
+   "added": "2026-12-16",
+   "rung": 4,
+   "label": "Exploited",
+   "driven_by": "CVE-2026-131524",
+   "window": "24 hours",
+   "due": "2026-12-17",
+   "recheck_by": "2026-12-17",
+   "owner": "Steven",
+   "expires": null,
+   "status": "window passed",
+   "tripwire": "a scanning feed showing mass targeting, or KEV ransomware use",
+   "smb_match": [
+    "cisco: asa"
+   ],
+   "edge": true,
+   "remote_access": false,
+   "max_cvss": 10,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rung": 4,
+     "status": "needs action",
+     "note": "intake"
+    },
+    {
+     "date": "2027-01-01",
+     "rung": 4,
+     "status": "window passed",
+     "note": "14 days past due and never marked done"
+    }
+   ],
+   "closed_on": "2027-01-01"
   }
  ],
- "updated": "2026-12-31"
+ "updated": "2027-01-01"
 }
