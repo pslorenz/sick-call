@@ -2,126 +2,6 @@
  "version": 2,
  "items": [
   {
-   "advisory": "spring-2026-12-02",
-   "name": "spring-2026-12-02",
-   "title": "Spring (AI, AMQP, Boot and 17 more)",
-   "cves": [
-    "CVE-2026-41698",
-    "CVE-2026-59273",
-    "CVE-2026-59329",
-    "CVE-2026-59330",
-    "CVE-2026-59331",
-    "CVE-2026-59333",
-    "CVE-2026-59336",
-    "CVE-2026-59337",
-    "CVE-2026-59338",
-    "CVE-2026-59339",
-    "CVE-2026-59342",
-    "CVE-2026-59344",
-    "CVE-2026-59345",
-    "CVE-2026-59348",
-    "CVE-2026-59350",
-    "CVE-2026-59351",
-    "CVE-2026-59352",
-    "CVE-2026-59353",
-    "CVE-2026-59356",
-    "CVE-2026-59361",
-    "CVE-2026-59362",
-    "CVE-2026-59363",
-    "CVE-2026-59364",
-    "CVE-2026-59365",
-    "CVE-2026-59367",
-    "CVE-2026-59368",
-    "CVE-2026-59369",
-    "CVE-2026-59370",
-    "CVE-2026-59371",
-    "CVE-2026-59372",
-    "CVE-2026-59373",
-    "CVE-2026-59374",
-    "CVE-2026-59376",
-    "CVE-2026-59377",
-    "CVE-2026-59378",
-    "CVE-2026-59379",
-    "CVE-2026-59381",
-    "CVE-2026-59382",
-    "CVE-2026-59383",
-    "CVE-2026-59389",
-    "CVE-2026-59390",
-    "CVE-2026-59391",
-    "CVE-2026-59392",
-    "CVE-2026-59393",
-    "CVE-2026-59394",
-    "CVE-2026-59395",
-    "CVE-2026-59398",
-    "CVE-2026-59399",
-    "CVE-2026-59400",
-    "CVE-2026-59401",
-    "CVE-2026-59403",
-    "CVE-2026-59404",
-    "CVE-2026-59405",
-    "CVE-2026-59406",
-    "CVE-2026-59407",
-    "CVE-2026-59408",
-    "CVE-2026-59409",
-    "CVE-2026-59410",
-    "CVE-2026-59411",
-    "CVE-2026-59412",
-    "CVE-2026-59413",
-    "CVE-2026-59414",
-    "CVE-2026-59416",
-    "CVE-2026-59417",
-    "CVE-2026-59418",
-    "CVE-2026-59419",
-    "CVE-2026-59425",
-    "CVE-2026-59426",
-    "CVE-2026-59427",
-    "CVE-2026-59428",
-    "CVE-2026-59429",
-    "CVE-2026-59430",
-    "CVE-2026-59431",
-    "CVE-2026-59432",
-    "CVE-2026-59433",
-    "CVE-2026-59434",
-    "CVE-2026-59435",
-    "CVE-2026-59436",
-    "CVE-2026-59437",
-    "CVE-2026-59438",
-    "CVE-2026-59439",
-    "CVE-2026-59440",
-    "CVE-2026-59441",
-    "CVE-2026-59443",
-    "CVE-2026-59444"
-   ],
-   "cve_count": 85,
-   "kev_cves": [],
-   "day0": "2026-12-02",
-   "added": "2026-12-02",
-   "rung": 0,
-   "label": "Theoretical",
-   "driven_by": "CVE-2026-41698",
-   "window": "normal cycle",
-   "due": "2027-01-01",
-   "recheck_by": "2027-01-01",
-   "owner": "Steven",
-   "expires": null,
-   "status": "watching",
-   "tripwire": "a public PoC",
-   "smb_match": [
-    "spring"
-   ],
-   "edge": false,
-   "remote_access": false,
-   "max_cvss": 9.4,
-   "history": [
-    {
-     "date": "2026-12-02",
-     "rung": 0,
-     "status": "watching",
-     "note": "intake"
-    }
-   ]
-  },
-  {
    "advisory": "synology-2026-12-03",
    "name": "synology-2026-12-03",
    "title": "Synology (Central Management System, MailPlus Server)",
@@ -158,44 +38,6 @@
    "edge": false,
    "remote_access": false,
    "max_cvss": 10,
-   "history": [
-    {
-     "date": "2026-12-03",
-     "rung": 0,
-     "status": "watching",
-     "note": "intake"
-    }
-   ]
-  },
-  {
-   "advisory": "synology-2026-12-02",
-   "name": "synology-2026-12-02",
-   "title": "Synology (Secure SignIn Service)",
-   "cves": [
-    "CVE-2026-13615",
-    "CVE-2026-13637",
-    "CVE-2026-141947"
-   ],
-   "cve_count": 3,
-   "kev_cves": [],
-   "day0": "2026-12-02",
-   "added": "2026-12-03",
-   "rung": 0,
-   "label": "Theoretical",
-   "driven_by": "CVE-2026-141947",
-   "window": "normal cycle",
-   "due": "2027-01-01",
-   "recheck_by": "2027-01-01",
-   "owner": "Steven",
-   "expires": null,
-   "status": "watching",
-   "tripwire": "a public PoC",
-   "smb_match": [
-    "synology"
-   ],
-   "edge": false,
-   "remote_access": false,
-   "max_cvss": 8.5,
    "history": [
     {
      "date": "2026-12-03",
@@ -3783,43 +3625,6 @@
    ]
   },
   {
-   "advisory": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1020/",
-   "name": "tv-2026-1020",
-   "title": "TeamViewer (Full Client, Full Client v13.2, Full Client v14.7 and 5 more)",
-   "cves": [
-    "CVE-2026-154958",
-    "CVE-2026-154959"
-   ],
-   "cve_count": 2,
-   "kev_cves": [],
-   "day0": "2026-12-22",
-   "added": "2026-12-22",
-   "rung": 0,
-   "label": "Theoretical",
-   "driven_by": "CVE-2026-154958",
-   "window": "72 hours",
-   "due": "2026-12-25",
-   "recheck_by": "2026-12-25",
-   "owner": "Steven",
-   "expires": null,
-   "status": "light duty",
-   "tripwire": "a public PoC",
-   "smb_match": [
-    "teamviewer"
-   ],
-   "edge": false,
-   "remote_access": true,
-   "max_cvss": 7.8,
-   "history": [
-    {
-     "date": "2026-12-22",
-     "rung": 0,
-     "status": "light duty",
-     "note": "intake"
-    }
-   ]
-  },
-  {
    "advisory": "n-able-2026-12-23",
    "name": "n-able-2026-12-23",
    "title": "N-able (MailAssure)",
@@ -4064,6 +3869,42 @@
      "date": "2027-01-01",
      "rung": 0,
      "status": "watching",
+     "note": "intake"
+    }
+   ]
+  },
+  {
+   "advisory": "mikrotik-2027-01-02",
+   "name": "mikrotik-2027-01-02",
+   "title": "Mikrotik (RouterOS)",
+   "cves": [
+    "CVE-2026-52346"
+   ],
+   "cve_count": 1,
+   "kev_cves": [],
+   "day0": "2027-01-02",
+   "added": "2027-01-02",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-52346",
+   "window": "7 days",
+   "due": "2027-01-09",
+   "recheck_by": "2027-01-09",
+   "owner": "Steven",
+   "expires": null,
+   "status": "light duty",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "mikrotik"
+   ],
+   "edge": true,
+   "remote_access": false,
+   "max_cvss": 4.8,
+   "history": [
+    {
+     "date": "2027-01-02",
+     "rung": 0,
+     "status": "light duty",
      "note": "intake"
     }
    ]
@@ -28509,7 +28350,223 @@
     }
    ],
    "closed_on": "2027-01-01"
+  },
+  {
+   "advisory": "spring-2026-12-02",
+   "name": "spring-2026-12-02",
+   "title": "Spring (AI, AMQP, Boot and 17 more)",
+   "cves": [
+    "CVE-2026-41698",
+    "CVE-2026-59273",
+    "CVE-2026-59329",
+    "CVE-2026-59330",
+    "CVE-2026-59331",
+    "CVE-2026-59333",
+    "CVE-2026-59336",
+    "CVE-2026-59337",
+    "CVE-2026-59338",
+    "CVE-2026-59339",
+    "CVE-2026-59342",
+    "CVE-2026-59344",
+    "CVE-2026-59345",
+    "CVE-2026-59348",
+    "CVE-2026-59350",
+    "CVE-2026-59351",
+    "CVE-2026-59352",
+    "CVE-2026-59353",
+    "CVE-2026-59356",
+    "CVE-2026-59361",
+    "CVE-2026-59362",
+    "CVE-2026-59363",
+    "CVE-2026-59364",
+    "CVE-2026-59365",
+    "CVE-2026-59367",
+    "CVE-2026-59368",
+    "CVE-2026-59369",
+    "CVE-2026-59370",
+    "CVE-2026-59371",
+    "CVE-2026-59372",
+    "CVE-2026-59373",
+    "CVE-2026-59374",
+    "CVE-2026-59376",
+    "CVE-2026-59377",
+    "CVE-2026-59378",
+    "CVE-2026-59379",
+    "CVE-2026-59381",
+    "CVE-2026-59382",
+    "CVE-2026-59383",
+    "CVE-2026-59389",
+    "CVE-2026-59390",
+    "CVE-2026-59391",
+    "CVE-2026-59392",
+    "CVE-2026-59393",
+    "CVE-2026-59394",
+    "CVE-2026-59395",
+    "CVE-2026-59398",
+    "CVE-2026-59399",
+    "CVE-2026-59400",
+    "CVE-2026-59401",
+    "CVE-2026-59403",
+    "CVE-2026-59404",
+    "CVE-2026-59405",
+    "CVE-2026-59406",
+    "CVE-2026-59407",
+    "CVE-2026-59408",
+    "CVE-2026-59409",
+    "CVE-2026-59410",
+    "CVE-2026-59411",
+    "CVE-2026-59412",
+    "CVE-2026-59413",
+    "CVE-2026-59414",
+    "CVE-2026-59416",
+    "CVE-2026-59417",
+    "CVE-2026-59418",
+    "CVE-2026-59419",
+    "CVE-2026-59425",
+    "CVE-2026-59426",
+    "CVE-2026-59427",
+    "CVE-2026-59428",
+    "CVE-2026-59429",
+    "CVE-2026-59430",
+    "CVE-2026-59431",
+    "CVE-2026-59432",
+    "CVE-2026-59433",
+    "CVE-2026-59434",
+    "CVE-2026-59435",
+    "CVE-2026-59436",
+    "CVE-2026-59437",
+    "CVE-2026-59438",
+    "CVE-2026-59439",
+    "CVE-2026-59440",
+    "CVE-2026-59441",
+    "CVE-2026-59443",
+    "CVE-2026-59444"
+   ],
+   "cve_count": 85,
+   "kev_cves": [],
+   "day0": "2026-12-02",
+   "added": "2026-12-02",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-41698",
+   "window": "normal cycle",
+   "due": "2027-01-01",
+   "recheck_by": "2027-01-01",
+   "owner": "Steven",
+   "expires": null,
+   "status": "held",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "spring"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 9.4,
+   "history": [
+    {
+     "date": "2026-12-02",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    },
+    {
+     "date": "2027-01-02",
+     "rung": 0,
+     "status": "held",
+     "note": "quiet past its window; deferral held"
+    }
+   ],
+   "closed_on": "2027-01-02"
+  },
+  {
+   "advisory": "synology-2026-12-02",
+   "name": "synology-2026-12-02",
+   "title": "Synology (Secure SignIn Service)",
+   "cves": [
+    "CVE-2026-13615",
+    "CVE-2026-13637",
+    "CVE-2026-141947"
+   ],
+   "cve_count": 3,
+   "kev_cves": [],
+   "day0": "2026-12-02",
+   "added": "2026-12-03",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-141947",
+   "window": "normal cycle",
+   "due": "2027-01-01",
+   "recheck_by": "2027-01-01",
+   "owner": "Steven",
+   "expires": null,
+   "status": "held",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "synology"
+   ],
+   "edge": false,
+   "remote_access": false,
+   "max_cvss": 8.5,
+   "history": [
+    {
+     "date": "2026-12-03",
+     "rung": 0,
+     "status": "watching",
+     "note": "intake"
+    },
+    {
+     "date": "2027-01-02",
+     "rung": 0,
+     "status": "held",
+     "note": "quiet past its window; deferral held"
+    }
+   ],
+   "closed_on": "2027-01-02"
+  },
+  {
+   "advisory": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1020/",
+   "name": "tv-2026-1020",
+   "title": "TeamViewer (Full Client, Full Client v13.2, Full Client v14.7 and 5 more)",
+   "cves": [
+    "CVE-2026-154958",
+    "CVE-2026-154959"
+   ],
+   "cve_count": 2,
+   "kev_cves": [],
+   "day0": "2026-12-22",
+   "added": "2026-12-22",
+   "rung": 0,
+   "label": "Theoretical",
+   "driven_by": "CVE-2026-154958",
+   "window": "72 hours",
+   "due": "2026-12-25",
+   "recheck_by": "2026-12-25",
+   "owner": "Steven",
+   "expires": null,
+   "status": "window passed",
+   "tripwire": "a public PoC",
+   "smb_match": [
+    "teamviewer"
+   ],
+   "edge": false,
+   "remote_access": true,
+   "max_cvss": 7.8,
+   "history": [
+    {
+     "date": "2026-12-22",
+     "rung": 0,
+     "status": "light duty",
+     "note": "intake"
+    },
+    {
+     "date": "2027-01-02",
+     "rung": 0,
+     "status": "window passed",
+     "note": "7 days past due with no escalation"
+    }
+   ],
+   "closed_on": "2027-01-02"
   }
  ],
- "updated": "2027-01-01"
+ "updated": "2027-01-02"
 }

@@ -1,6 +1,6 @@
 # The Binnacle List
 
-Updated 2027-01-01. What came through sick call, and what it means for the plan of the day.
+Updated 2027-01-02. What came through sick call, and what it means for the plan of the day.
 
 sick-call triages; it isn't incident response. Credible signs of compromise in your own environment go to your IR plan, not this list.
 
@@ -18,19 +18,19 @@ Being exploited, or working exploit code is public. Act inside the window.
 
 Nothing public yet, but internet-facing edge or remote-access gear gets a short window anyway. Due dates here are sick-call's defaults. If your contract SLA is shorter, it wins.
 
-- [TeamViewer (Full Client, Full Client v13.2, Full Client v14.7 and 5 more): 2 CVEs](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1020/). 72 hours, due 2026-12-25 (overdue)
 - Ubiquiti Inc (UniFi Mobile Routers): 6 CVEs. 7 days, due 2026-12-28 (overdue)
 - Ubiquiti Inc (Cloud Gateways, Cloud Keys, Dream Machines and 10 more): 10 CVEs. 7 days, due 2027-01-06
+- Mikrotik (RouterOS): 1 CVE. 7 days, due 2027-01-09
 
 ## Escalated (1): in the last 7 days
 
 - [SonicWall (SMA1000): 1 CVE](https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024): now rung 4 (Exploited), 24 hours, due 2026-12-29
 
-## On the list (63): watching
+## On the list (61): watching
 
 Deferred to the normal patch cycle and re-scored every day. Any one of them moves up the day a public PoC, working exploit code, or a KEV listing appears.
 
-Rechecks due in the next 7 days: 15.
+Rechecks due in the next 7 days: 13.
 
 ## Sick call commandos (5): the last 90 days
 
@@ -45,8 +45,8 @@ The vendors that keep turning up at sick call. Ranked by short-window bulletins 
 | SonicWall | 6 | 19 | 6 | 2 | 5.5 |
 
 
-## Cleared (17): this week
+## Cleared (15): this week
 
-Deferral held: 5. Window passed: 12. Marked done: 0.
+Deferral held: 4. Window passed: 11. Marked done: 0.
 
 The full record, with every item's history, is in [watchlist.json](watchlist.json).
